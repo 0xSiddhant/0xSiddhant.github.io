@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.0xsiddhant.com/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://www.0xsiddhant.com/projects/cerebro/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://www.0xsiddhant.com/projects/bifrost/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://www.0xsiddhant.com/projects/mock-api/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://www.0xsiddhant.com/projects/sonorus/</loc>
+    <lastmod>2026-12-04</lastmod>
   </url>
 </urlset>

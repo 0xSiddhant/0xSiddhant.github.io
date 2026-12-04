@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Cerebro — In-App Network Inspector for iOS · 0xSiddhant</title>
+<meta name="description" content="Free, open-source network inspector inside your iOS app. See HTTP, WebSocket, SSE and protobuf traffic and your app's files, with no proxy or certificates." />
+<meta name="author" content="Siddhant Kumar" />
+<link rel="canonical" href="https://www.0xsiddhant.com/projects/cerebro/" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<meta name="color-scheme" content="dark" />
+<meta name="theme-color" content="#0E0F13" />
+
+<!-- Link previews -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="0xSiddhant" />
+<meta property="og:title" content="Cerebro — a network inspector inside your iOS app" />
+<meta property="og:description" content="See every request your iOS app makes, and every file it keeps, from inside the app. HTTP, WebSockets, Server-Sent Events and protobuf, with no proxy and no certificates." />
+<meta property="og:url" content="https://www.0xsiddhant.com/projects/cerebro/" />
+<meta property="og:image" content="https://www.0xsiddhant.com/images/og/cerebro.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Cerebro, a network inspector inside your iOS app, with screenshots of its HTTP list and request inspector" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@0x_Siddhant" />
+<meta name="twitter:creator" content="@0x_Siddhant" />
+<meta name="twitter:title" content="Cerebro — a network inspector inside your iOS app" />
+<meta name="twitter:description" content="See every request your iOS app makes, and every file it keeps, from inside the app. HTTP, WebSockets, Server-Sent Events and protobuf, with no proxy and no certificates." />
+<meta name="twitter:image" content="https://www.0xsiddhant.com/images/og/cerebro.png" />
+<meta name="twitter:image:alt" content="Cerebro, a network inspector inside your iOS app, with screenshots of its HTTP list and request inspector" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.0xsiddhant.com/projects/cerebro/#webpage",
+      "url": "https://www.0xsiddhant.com/projects/cerebro/",
+      "name": "Cerebro — In-App Network Inspector for iOS",
+      "description": "Cerebro is a free, open-source network inspector that runs inside your iOS app. It shows HTTP, WebSocket, Server-Sent Events and protobuf traffic, plus the app's own files, with no proxy and no certificates.",
+      "inLanguage": "en",
+      "isPartOf": { "@id": "https://www.0xsiddhant.com/#website" },
+      "about": { "@id": "https://www.0xsiddhant.com/projects/cerebro/#software" },
+      "mainEntity": { "@id": "https://www.0xsiddhant.com/projects/cerebro/#software" },
+      "breadcrumb": { "@id": "https://www.0xsiddhant.com/projects/cerebro/#breadcrumb" },
+      "primaryImageOfPage": { "@type": "ImageObject", "url": "https://www.0xsiddhant.com/images/og/cerebro.png", "width": 1200, "height": 630 },
+      "author": { "@id": "https://www.0xsiddhant.com/#person" },
+      "datePublished": "2026-12-04",
+      "dateModified": "2026-12-04"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.0xsiddhant.com/projects/cerebro/#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.0xsiddhant.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Projects", "item": "https://www.0xsiddhant.com/#projects" },
+        { "@type": "ListItem", "position": 3, "name": "Cerebro", "item": "https://www.0xsiddhant.com/projects/cerebro/" }
+      ]
+    },
+    {
+      "@type": ["SoftwareApplication", "SoftwareSourceCode"],
+      "@id": "https://www.0xsiddhant.com/projects/cerebro/#software",
+      "name": "Cerebro",
+      "alternateName": "Cerebro iOS network inspector",
+      "description": "A debug-only network inspector that lives inside an iOS app. Add the Swift package, call Cerebro.start(), and a floating button opens a dashboard with every HTTP request, WebSocket frame, Server-Sent Events stream and decoded protobuf body the app sent and received, plus a browser for the app's own files. No proxy, no certificates, no Mac.",
+      "url": "https://www.0xsiddhant.com/projects/cerebro/",
+      "mainEntityOfPage": "https://www.0xsiddhant.com/projects/cerebro/",
+      "sameAs": ["https://github.com/0xSiddhant/Cerebro", "https://swiftpackageindex.com/0xSiddhant/Cerebro"],
+      "codeRepository": "https://github.com/0xSiddhant/Cerebro",
+      "programmingLanguage": "Swift",
+      "runtimePlatform": "iOS 16 and later, iPadOS 16 and later",
+      "applicationCategory": "DeveloperApplication",
+      "applicationSubCategory": "Network debugging",
+      "operatingSystem": "iOS 16+, iPadOS 16+",
+      "softwareVersion": "1.0.1",
+      "softwareRequirements": "Swift 5.9 or later",
+      "license": "https://opensource.org/licenses/MIT",
+      "isAccessibleForFree": true,
+      "image": "https://www.0xsiddhant.com/images/cerebro-icon.svg",
+      "screenshot": [
+        "https://www.0xsiddhant.com/images/cerebro-http-list-603.webp",
+        "https://www.0xsiddhant.com/images/cerebro-inspector-603.webp",
+        "https://www.0xsiddhant.com/images/cerebro-socket-timeline-603.webp",
+        "https://www.0xsiddhant.com/images/cerebro-files-603.webp"
+      ],
+      "featureList": [
+        "Captures URLSession traffic with no code change, including URLSession.shared and background sessions",
+        "Captures URLSessionWebSocketTask frames, NWConnection through a drop-in wrapper, and other socket engines through a one-line bridge",
+        "Shows Server-Sent Events streams live as events arrive",
+        "Decodes protobuf HTTP bodies and binary socket frames to JSON using the app's existing .pb.swift types",
+        "Pretty-prints JSON and decompresses gzip and zlib bodies",
+        "Timing breakdown, sizes on the wire, HTTP and TLS versions and connection reuse for each request",
+        "Files tab to browse, preview, change and share the app's sandbox and App Group containers",
+        "Copy a request as cURL, share it as JSON, or export the session as HAR 1.2",
+        "Redacts selected headers, body fields and query parameters before anything is stored",
+        "Off by default in Ad Hoc, TestFlight and App Store builds",
+        "Previous sessions kept on the device survive a crash or relaunch"
+      ],
+      "keywords": "iOS network inspector, iOS network debugger, in-app network logger, HTTP inspector, URLSession logging, WebSocket debugger, Server-Sent Events, protobuf viewer, HAR export, Charles Proxy alternative, Proxyman alternative, Swift package",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "author": { "@id": "https://www.0xsiddhant.com/#person" },
+      "datePublished": "2026-11-14"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.0xsiddhant.com/#person",
+      "name": "Siddhant Kumar",
+      "alternateName": "0xSiddhant",
+      "jobTitle": "Senior Mobile Engineer",
+      "url": "https://www.0xsiddhant.com/",
+      "sameAs": ["https://github.com/0xSiddhant", "https://x.com/0x_Siddhant", "https://linkedin.com/in/siddhantkr"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.0xsiddhant.com/#website",
+      "url": "https://www.0xsiddhant.com/",
+      "name": "0xSiddhant"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.0xsiddhant.com/projects/cerebro/#faq",
+      "url": "https://www.0xsiddhant.com/projects/cerebro/#faq",
+      "isPartOf": {
+        "@id": "https://www.0xsiddhant.com/projects/cerebro/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I see the network requests my iOS app makes without a proxy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Add Cerebro as a Swift package and call Cerebro.start() when your app launches. It captures URLSession traffic from inside the app, so there's no Wi-Fi proxy to set, no root certificate to install and no Mac to connect. Tap the floating button to open the dashboard and see every request live, on the device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Cerebro work with SSL pinning?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Cerebro records requests inside your app, so it never has to intercept TLS the way a proxy does. Certificate pinning and client certificates keep working, because those challenges still reach your session delegate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Cerebro inspect WebSockets and Server-Sent Events?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. URLSessionWebSocketTask frames, pings, opens and closes are captured with no code change, and each socket shows as a conversation in its timeline. A Server-Sent Events stream is listed as soon as its response arrives, with events parsed as they come in. NWConnection uses the drop-in MonitoredNWConnection, and engines such as Starscream or Socket.IO use a one-line bridge."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I view protobuf responses as JSON on iOS?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Add the CerebroProto product and write a rule that maps a host and path to a message type from your existing .pb.swift files, in code or in a shared traffic_map.json file. Matching HTTP bodies and binary socket frames then show as a collapsible JSON tree, with the raw bytes alongside. You don't need the .proto files."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will Cerebro run in my TestFlight or App Store build?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not unless you opt in. Cerebro decides from how the app is signed: it captures in the simulator and in development-signed builds, and stays off in Ad Hoc, TestFlight and App Store builds unless you set allowsDistributionBuilds. With CocoaPods you can also leave it out of Release builds entirely."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Cerebro send captured data anywhere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The live session stays in memory, and a redacted copy is written to your app's Caches folder so the previous session survives a relaunch or a crash. Nothing leaves the device unless you share it, and Cerebro warns you first. The only optional network call is a public IP lookup in System Info, which is off by default."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I hide tokens, cookies and passwords?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pass RedactionRules to CerebroConfiguration: common credential headers such as Authorization and cookies, your own headers, JSON keys at any depth, and query parameters. They're replaced with [redacted] before anything is stored, so they never reach the dashboard, the console, an export or the disk."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What can't Cerebro capture?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Traffic from WKWebView, AVPlayer streams, gRPC over SwiftNIO, and sockets that don't go through MonitoredNWConnection or the bridge."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Cerebro free, and what does it need?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Cerebro is open source under the MIT License. It needs iOS or iPadOS 16 or later and Swift 5.9 or later, asks for no permissions and adds no Info.plist keys."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="preload" href="/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/fonts/geist-mono-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/css/site.css" />
+<script src="/js/faq.js" defer></script>
+</head>
+<body id="top">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-out" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9" /></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6" /></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></symbol>
+  <symbol id="i-wave" viewBox="0 0 24 24"><path d="M3 12h4l3-8 4 16 3-8h4" /></symbol>
+  <symbol id="i-braces" viewBox="0 0 24 24"><path d="M8 4H7a2 2 0 0 0-2 2v4a2 2 0 0 1-2 2 2 2 0 0 1 2 2v4a2 2 0 0 0 2 2h1M16 4h1a2 2 0 0 1 2 2v4a2 2 0 0 0 2 2 2 2 0 0 0-2 2v4a2 2 0 0 1-2 2h-1" /></symbol>
+  <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></symbol>
+  <symbol id="i-gauge" viewBox="0 0 24 24"><path d="M3.5 18a9 9 0 1 1 17 0" /><path d="M12 14l4-4" /></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 3v12M7 8l5-5 5 5" /><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6" /></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z" /><path d="M9 12l2 2 4-4" /></symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="nav" aria-label="Primary">
+  <div class="wrap nav-in">
+    <a class="brand" href="/"><span class="avatar" aria-hidden="true">SK</span>Siddhant Kumar</a>
+    <div class="nav-links">
+      <a class="navlink" href="/#experience">Experience</a>
+      <a class="navlink" href="/#projects">Projects</a>
+      <a class="navlink" href="/#toolbox">Toolbox</a>
+      <a class="btn" href="/#contact">Get in touch</a>
+    </div>
+  </div>
+</nav>
+
+<main id="main">
+
+<header class="wrap p-hero">
+  <nav aria-label="Breadcrumb">
+    <ol class="crumbs">
+      <li><a href="/">Home</a></li>
+      <li><a href="/#projects">Projects</a></li>
+      <li><span aria-current="page">Cerebro</span></li>
+    </ol>
+  </nav>
+  <div class="p-head">
+    <img class="p-icon" src="/images/cerebro-icon.svg" alt="" width="64" height="64" />
+    <div class="meta"><span class="kind">iOS library · Swift · v1.0.1</span><span class="status">Released</span></div>
+  </div>
+  <h1><span class="p-name">Cerebro</span> <span class="p-what">A network inspector inside your iOS app</span></h1>
+  <p class="p-lede">Cerebro is a free, open-source debugging tool for iOS developers. Add the Swift package, call <code>Cerebro.start()</code>, and a floating button opens a dashboard with every request your app sent and received — HTTP, WebSockets, Server-Sent Events and protobuf — live, with no proxy, no certificates and no Mac. It shows the files your app keeps on disk, too.</p>
+  <ul class="platforms" aria-label="At a glance">
+    <li class="primary"><span class="dot" aria-hidden="true"></span>iOS &amp; iPadOS 16+</li>
+    <li>Swift 5.9+</li>
+    <li>SPM · CocoaPods · XCFramework</li>
+    <li>No permissions</li>
+    <li>MIT License</li>
+  </ul>
+  <div class="hero-ctas">
+    <a class="btn btn-lg" href="https://github.com/0xSiddhant/Cerebro" target="_blank" rel="noopener">View on GitHub<svg class="ic" width="16" height="16" aria-hidden="true"><use href="#i-out" /></svg></a>
+    <a class="ghost btn-lg" href="https://github.com/0xSiddhant/Cerebro/blob/main/docs/GUIDE.md" target="_blank" rel="noopener">Read the guide<svg class="ic" width="14" height="14" aria-hidden="true"><use href="#i-out" /></svg></a>
+    <a class="ghost btn-lg" href="https://swiftpackageindex.com/0xSiddhant/Cerebro" target="_blank" rel="noopener">Swift Package Index<svg class="ic" width="14" height="14" aria-hidden="true"><use href="#i-out" /></svg></a>
+  </div>
+
+  <div class="showcase">
+    <ul class="gallery" aria-label="Screenshots">
+      <li><figure>
+        <img src="/images/cerebro-http-list-603.webp" srcset="/images/cerebro-http-list-300.webp 300w, /images/cerebro-http-list-603.webp 603w" sizes="(min-width: 1240px) 250px, (min-width: 761px) 20vw, 42vw" alt="Cerebro's HTTP list in light mode, with a search field, status filters, and one row per request with a coloured method tag and a status badge" width="603" height="1311" decoding="async" />
+        <figcaption>HTTP list</figcaption>
+      </figure></li>
+      <li><figure>
+        <img src="/images/cerebro-inspector-603.webp" srcset="/images/cerebro-inspector-300.webp 300w, /images/cerebro-inspector-603.webp 603w" sizes="(min-width: 1240px) 250px, (min-width: 761px) 20vw, 42vw" alt="The Log Inspector in dark mode on a request's Response page, with its time, size, type and protocol, a body preview, a Copy cURL button and the response headers" width="603" height="1311" decoding="async" />
+        <figcaption>Log Inspector</figcaption>
+      </figure></li>
+      <li><figure>
+        <img src="/images/cerebro-socket-timeline-603.webp" srcset="/images/cerebro-socket-timeline-300.webp 300w, /images/cerebro-socket-timeline-603.webp 603w" sizes="(min-width: 1240px) 250px, (min-width: 761px) 20vw, 42vw" alt="A socket's timeline in light mode, with the frame sent in violet on the right and the reply on the left" width="603" height="1311" loading="lazy" decoding="async" />
+        <figcaption>Socket timeline</figcaption>
+      </figure></li>
+      <li><figure>
+        <img src="/images/cerebro-files-603.webp" srcset="/images/cerebro-files-300.webp 300w, /images/cerebro-files-603.webp 603w" sizes="(min-width: 1240px) 250px, (min-width: 761px) 20vw, 42vw" alt="The Files tab in dark mode on a folder of sample files, each with its icon, size and date" width="603" height="1311" loading="lazy" decoding="async" />
+        <figcaption>Files</figcaption>
+      </figure></li>
+    </ul>
+  </div>
+</header>
+
+<section id="features" class="wrap p-sec" aria-labelledby="features-h">
+  <h2 id="features-h" class="h2">What Cerebro does</h2>
+  <p class="lede">A debug-only inspector that lives in your app. It captures traffic as your app makes it, so you can watch requests on the phone while you test, and share them when something goes wrong.</p>
+  <div class="grid feats">
+    <article class="feat">
+      <span class="tile" aria-hidden="true"><svg class="ic ic-thin" width="20" height="20"><use href="#i-wave" /></svg></span>
+      <h3>Every kind of traffic</h3>
+      <p class="desc"><code>URLSession</code> with no code change, including <code>URLSession.shared</code> and background uploads and downloads. <code>URLSessionWebSocketTask</code> frames, pings, opens and closes. Server-Sent Events while the stream is still open. <code>NWConnection</code> through a drop-in wrapper, and Starscream, Socket.IO or any other socket engine through a one-line bridge.</p>
+    </article>
+    <article class="feat">
+      <span class="tile" aria-hidden="true"><svg class="ic ic-thin" width="20" height="20"><use href="#i-braces" /></svg></span>
+      <h3>Readable payloads</h3>
+      <p class="desc">Pretty JSON, gzip and zlib unpacked, and binary protobuf decoded to a collapsible JSON tree from rules you write once. Rules map a host and path to the <code>.pb.swift</code> types your app already has, so you never need the <code>.proto</code> files. gRPC-web framing can be stripped too.</p>
+    </article>
+    <article class="feat">
+      <span class="tile" aria-hidden="true"><svg class="ic ic-thin" width="20" height="20"><use href="#i-folder" /></svg></span>
+      <h3>Your app's files</h3>
+      <p class="desc">The Files tab browses your app's data container, its bundle and any App Group you name. Property lists — including <code>UserDefaults</code> — open as JSON, and images, PDFs, video and documents open in Quick Look. Rename, copy, move, delete, import and share, without downloading the container from Xcode.</p>
+    </article>
+    <article class="feat">
+      <span class="tile" aria-hidden="true"><svg class="ic ic-thin" width="20" height="20"><use href="#i-gauge" /></svg></span>
+      <h3>Answers, not just logs</h3>
+      <p class="desc">For every request: a timing breakdown, sizes on the wire and after decoding, addresses, HTTP and TLS versions, and connection reuse. System Info adds the connection type, VPN or proxy, IP addresses, average response time and download speed, and what the session has sent and received.</p>
+    </article>
+    <article class="feat">
+      <span class="tile" aria-hidden="true"><svg class="ic ic-thin" width="20" height="20"><use href="#i-share" /></svg></span>
+      <h3>Easy to share</h3>
+      <p class="desc">Copy any request as a cURL command, share one as JSON, or export the whole session as a HAR 1.2 file that browser developer tools, Charles and Proxyman can open. Search the list by URL, method or status, and filter by 2xx, 4xx, 5xx or failed.</p>
+    </article>
+    <article class="feat">
+      <span class="tile" aria-hidden="true"><svg class="ic ic-thin" width="20" height="20"><use href="#i-shield" /></svg></span>
+      <h3>Safe by default</h3>
+      <p class="desc">Off in Ad Hoc, TestFlight and App Store builds unless you opt in. Redacts the headers, body fields and query parameters you choose before anything is stored, and sends nothing off the device. The previous session is kept on the device, so you can still read it after a crash.</p>
+    </article>
+  </div>
+</section>
+
+<section id="get-started" class="wrap p-sec" aria-labelledby="start-h">
+  <h2 id="start-h" class="h2">Start in one line</h2>
+  <p class="lede">Install with Swift Package Manager, CocoaPods from Git, or a prebuilt XCFramework. They all need the same code.</p>
+  <ol class="grid steps code-steps">
+    <li>
+      <span class="num">01</span>
+      <h3>Add the package</h3>
+      <p class="desc">In Xcode, choose File › Add Package Dependencies, enter the URL, and add the <strong>Cerebro</strong> product to your app target. Add <strong>CerebroProto</strong> only if you decode protobuf.</p>
+      <div class="term">
+        <div class="term-bar"><i></i><i></i><i></i>Package URL</div>
+        <pre class="code"><code>https://github.com/0xSiddhant/Cerebro.git</code></pre>
+      </div>
+    </li>
+    <li>
+      <span class="num">02</span>
+      <h3>Start it at launch</h3>
+      <p class="desc">Call <code>Cerebro.start()</code> as early as you can, before you create any <code>URLSession</code> configuration. A floating button appears: tap it for the dashboard, drag it anywhere, or shake to hide it.</p>
+      <div class="term">
+        <div class="term-bar"><i></i><i></i><i></i>MyApp.swift</div>
+<pre class="code"><code><span class="k">import</span> Cerebro
+<span class="k">import</span> SwiftUI
+
+<span class="k">@main</span>
+<span class="k">struct</span> <span class="t">MyApp</span>: <span class="t">App</span> {
+    <span class="k">init</span>() {
+        Cerebro.<span class="f">start</span>()
+    }
+
+    <span class="k">var</span> body: <span class="k">some</span> <span class="t">Scene</span> {
+        <span class="t">WindowGroup</span> { <span class="t">ContentView</span>() }
+    }
+}</code></pre>
+      </div>
+    </li>
+    <li>
+      <span class="num">03</span>
+      <h3>Redact what you choose</h3>
+      <p class="desc">Nothing is redacted until you select it. Pick credential headers, your own headers, JSON keys and query parameters, and they're replaced with <code>[redacted]</code> before anything is stored.</p>
+      <div class="term">
+        <div class="term-bar"><i></i><i></i><i></i>Optional</div>
+<pre class="code"><code><span class="k">let</span> rules = <span class="t">RedactionRules</span>(
+    sensitiveHeaders: [.authorization],
+    jsonKeys: [<span class="s">"password"</span>, <span class="s">"token"</span>],
+    queryParameters: [<span class="s">"api_key"</span>]
+)
+Cerebro.<span class="f">start</span>(<span class="t">CerebroConfiguration</span>(
+    redaction: rules
+))</code></pre>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<section id="compare" class="wrap p-sec" aria-labelledby="compare-h">
+  <h2 id="compare-h" class="h2">How Cerebro compares</h2>
+  <p class="lede">Cerebro isn't the only way to see what your iOS app sends. Here's how the common options work, and when each one is the better pick.</p>
+  <div class="card table-card">
+    <table class="cmp">
+      <thead>
+        <tr><th scope="col">Tool</th><th scope="col">How it works</th><th scope="col">Pick it when</th></tr>
+      </thead>
+      <tbody>
+        <tr class="self">
+          <th scope="row">Cerebro</th>
+          <td data-label="How it works">A Swift package inside your app. It records requests before they're encrypted and shows them on the device.</td>
+          <td data-label="Pick it when">You want to inspect on the phone itself, with nothing to set up on the device or a Mac — including WebSockets, Server-Sent Events, protobuf and the app's own files.</td>
+        </tr>
+        <tr>
+          <th scope="row">Charles Proxy, Proxyman for Mac</th>
+          <td data-label="How it works">A proxy on your computer. The phone sends its traffic through it and trusts the proxy's root certificate so HTTPS can be read.</td>
+          <td data-label="Pick it when">You need traffic from every app on the device, or want to change it with breakpoints, Map Local or throttling. Apps that pin certificates have to turn pinning off first.</td>
+        </tr>
+        <tr>
+          <th scope="row">Proxyman Atlantis</th>
+          <td data-label="How it works">A framework in your app that sends its traffic to the Proxyman app on your Mac, with no proxy or certificate setup.</td>
+          <td data-label="Pick it when">You already use Proxyman and want your app's traffic on your Mac's screen. The phone and the Mac need to be on the same network.</td>
+        </tr>
+        <tr>
+          <th scope="row">Pulse</th>
+          <td data-label="How it works">An open-source logging framework for Apple platforms that records <code>URLSession</code> requests next to your logs, with in-app views and a Mac app, Pulse Pro.</td>
+          <td data-label="Pick it when">You want structured app logs and network requests in one console, and are happy to wire it into your logging and networking code.</td>
+        </tr>
+        <tr>
+          <th scope="row">Xcode Instruments (HTTP Traffic)</th>
+          <td data-label="How it works">Apple's profiler records <code>URLSession</code> tasks while you profile the app from Xcode on a Mac.</td>
+          <td data-label="Pick it when">You're already profiling and want request timing next to CPU, memory and hangs.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="cmp-note">They work well together: Cerebro's HAR export opens in Charles, Proxyman and browser developer tools. Details about other tools come from their public documentation, as of December 2026.</p>
+</section>
+
+<section id="faq" class="wrap p-sec" aria-labelledby="faq-h">
+  <h2 id="faq-h" class="h2">Questions</h2>
+  <div class="faq">
+    <div class="faq-item">
+      <h3>How do I see the network requests my iOS app makes without a proxy?</h3>
+      <div class="ans"><p>Add Cerebro as a Swift package and call <code>Cerebro.start()</code> when your app launches. It captures <code>URLSession</code> traffic from inside the app, so there's no Wi-Fi proxy to set, no root certificate to install and no Mac to connect. Tap the floating button to open the dashboard and see every request live, on the device.</p></div>
+    </div>
+    <div class="faq-item">
+      <h3>Does Cerebro work with SSL pinning?</h3>
+      <div class="ans"><p>Yes. Cerebro records requests inside your app, so it never has to intercept TLS the way a proxy does. Certificate pinning and client certificates keep working, because those challenges still reach your session delegate.</p></div>
+    </div>
+    <div class="faq-item">
+      <h3>Can Cerebro inspect WebSockets and Server-Sent Events?</h3>
+      <div class="ans"><p>Yes. <code>URLSessionWebSocketTask</code> frames, pings, opens and closes are captured with no code change, and each socket shows as a conversation in its timeline. A Server-Sent Events stream is listed as soon as its response arrives, with events parsed as they come in. <code>NWConnection</code> uses the drop-in <code>MonitoredNWConnection</code>, and engines such as Starscream or Socket.IO use a one-line bridge.</p></div>
+    </div>
+    <div class="faq-item">
+      <h3>How do I view protobuf responses as JSON on iOS?</h3>
+      <div class="ans"><p>Add the CerebroProto product and write a rule that maps a host and path to a message type from your existing <code>.pb.swift</code> files, in code or in a shared <code>traffic_map.json</code> file. Matching HTTP bodies and binary socket frames then show as a collapsible JSON tree, with the raw bytes alongside. You don't need the <code>.proto</code> files.</p></div>
+    </div>
+    <div class="faq-item">
+      <h3>Will Cerebro run in my TestFlight or App Store build?</h3>
+      <div class="ans"><p>Not unless you opt in. Cerebro decides from how the app is signed: it captures in the simulator and in development-signed builds, and stays off in Ad Hoc, TestFlight and App Store builds unless you set <code>allowsDistributionBuilds</code>. With CocoaPods you can also leave it out of Release builds entirely.</p></div>
+    </div>
+    <div class="faq-item">
+      <h3>Does Cerebro send captured data anywhere?</h3>
+      <div class="ans"><p>No. The live session stays in memory, and a redacted copy is written to your app's Caches folder so the previous session survives a relaunch or a crash. Nothing leaves the device unless you share it, and Cerebro warns you first. The only optional network call is a public IP lookup in System Info, which is off by default.</p></div>
+    </div>
+    <div class="faq-item">
+      <h3>How do I hide tokens, cookies and passwords?</h3>
+      <div class="ans"><p>Pass <code>RedactionRules</code> to <code>CerebroConfiguration</code>: common credential headers such as <code>Authorization</code> and cookies, your own headers, JSON keys at any depth, and query parameters. They're replaced with <code>[redacted]</code> before anything is stored, so they never reach the dashboard, the console, an export or the disk.</p></div>
+    </div>
+    <div class="faq-item">
+      <h3>What can't Cerebro capture?</h3>
+      <div class="ans"><p>Traffic from <code>WKWebView</code>, <code>AVPlayer</code> streams, gRPC over SwiftNIO, and sockets that don't go through <code>MonitoredNWConnection</code> or the bridge.</p></div>
+    </div>
+    <div class="faq-item">
+      <h3>Is Cerebro free, and what does it need?</h3>
+      <div class="ans"><p>Yes. Cerebro is open source under the MIT License. It needs iOS or iPadOS 16 or later and Swift 5.9 or later, asks for no permissions and adds no <code>Info.plist</code> keys.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="more" class="wrap p-sec p-end" aria-labelledby="more-h">
+  <h2 id="more-h" class="h2">More projects</h2>
+  <div class="grid more">
+    <article class="mini lift">
+      <span class="stack">Web app + LAN hub</span>
+      <h3>Bifrost</h3>
+      <p class="desc">A private hub for every device on your Wi-Fi: file transfer, a shared clipboard and a workbench of developer tools.</p>
+      <a class="tlink stretched" href="/projects/bifrost/">More about Bifrost<svg class="ic" width="14" height="14" aria-hidden="true"><use href="#i-right" /></svg></a>
+    </article>
+    <article class="mini lift">
+      <span class="stack">Hosted mock API</span>
+      <h3>Mock API</h3>
+      <p class="desc">Upload any JSON, get a URL, then make it slow, flaky or wrong with one query parameter.</p>
+      <a class="tlink stretched" href="/projects/mock-api/">More about Mock API<svg class="ic" width="14" height="14" aria-hidden="true"><use href="#i-right" /></svg></a>
+    </article>
+    <article class="mini lift">
+      <span class="stack">Browser extension</span>
+      <h3>Sonorus</h3>
+      <p class="desc">Select any text on a web page and hear it instantly, with a floating, draggable player.</p>
+      <a class="tlink stretched" href="/projects/sonorus/">More about Sonorus<svg class="ic" width="14" height="14" aria-hidden="true"><use href="#i-right" /></svg></a>
+    </article>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-in">
+    <span>© 2026 Siddhant Kumar · 0xSiddhant</span>
+    <a href="/#projects">All projects</a>
+    <a href="#top">Back to top<svg class="ic" width="14" height="14" aria-hidden="true"><use href="#i-up" /></svg></a>
+  </div>
+</footer>
+
+</body>
+</html>

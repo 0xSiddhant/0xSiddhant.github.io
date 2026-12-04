@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Sonorus — Free Text-to-Speech Browser Extension · 0xSiddhant</title>
+<meta name="description" content="Sonorus is a free text-to-speech extension: select text on any web page or PDF and hear it read aloud from a floating player. No account, no data collected." />
+<meta name="author" content="Siddhant Kumar" />
+<link rel="canonical" href="https://www.0xsiddhant.com/projects/sonorus/" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<meta name="color-scheme" content="dark" />
+<meta name="theme-color" content="#0E0F13" />
+
+<!-- Link previews -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="0xSiddhant" />
+<meta property="og:title" content="Sonorus — select any text, hear it instantly" />
+<meta property="og:description" content="A free text-to-speech browser extension with a floating, draggable player. Your voice, your speed, no account and no data collected." />
+<meta property="og:url" content="https://www.0xsiddhant.com/projects/sonorus/" />
+<meta property="og:image" content="https://www.0xsiddhant.com/images/og/sonorus.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Sonorus, a text-to-speech browser extension, reading a highlighted paragraph aloud with its floating pill player" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@0x_Siddhant" />
+<meta name="twitter:creator" content="@0x_Siddhant" />
+<meta name="twitter:title" content="Sonorus — select any text, hear it instantly" />
+<meta name="twitter:description" content="A free text-to-speech browser extension with a floating, draggable player. Your voice, your speed, no account and no data collected." />
+<meta name="twitter:image" content="https://www.0xsiddhant.com/images/og/sonorus.png" />
+<meta name="twitter:image:alt" content="Sonorus, a text-to-speech browser extension, reading a highlighted paragraph aloud with its floating pill player" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.0xsiddhant.com/projects/sonorus/#webpage",
+      "url": "https://www.0xsiddhant.com/projects/sonorus/",
+      "name": "Sonorus — Free Text-to-Speech Browser Extension",
+      "description": "Sonorus is a free text-to-speech browser extension. Select text on any web page or PDF and hear it read aloud from a floating, draggable player, with no account and no data collected.",
+      "inLanguage": "en",
+      "isPartOf": { "@id": "https://www.0xsiddhant.com/#website" },
+      "about": { "@id": "https://www.0xsiddhant.com/projects/sonorus/#software" },
+      "mainEntity": { "@id": "https://www.0xsiddhant.com/projects/sonorus/#software" },
+      "breadcrumb": { "@id": "https://www.0xsiddhant.com/projects/sonorus/#breadcrumb" },
+      "primaryImageOfPage": { "@type": "ImageObject", "url": "https://www.0xsiddhant.com/images/og/sonorus.png", "width": 1200, "height": 630 },
+      "author": { "@id": "https://www.0xsiddhant.com/#person" },
+      "datePublished": "2026-12-04",
+      "dateModified": "2026-12-04"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.0xsiddhant.com/projects/sonorus/#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.0xsiddhant.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Projects", "item": "https://www.0xsiddhant.com/#projects" },
+        { "@type": "ListItem", "position": 3, "name": "Sonorus", "item": "https://www.0xsiddhant.com/projects/sonorus/" }
+      ]
+    },
+    {
+      "@type": ["SoftwareApplication", "SoftwareSourceCode"],
+      "@id": "https://www.0xsiddhant.com/projects/sonorus/#software",
+      "name": "Sonorus",
+      "description": "A text-to-speech browser extension. Select any text on a web page, click the speaker icon that appears, and a floating, draggable pill player reads it aloud with the voice and speed you choose. Reads text in iframes, web components and Chrome's PDF viewer. No account, no data collected.",
+      "url": "https://chromewebstore.google.com/detail/sonorus/dfoaejphkodaliddeobfiaicapagjmba",
+      "installUrl": "https://chromewebstore.google.com/detail/sonorus/dfoaejphkodaliddeobfiaicapagjmba",
+      "mainEntityOfPage": "https://www.0xsiddhant.com/projects/sonorus/",
+      "sameAs": "https://github.com/0xSiddhant/sonorus",
+      "codeRepository": "https://github.com/0xSiddhant/sonorus",
+      "programmingLanguage": "JavaScript",
+      "applicationCategory": "BrowserApplication",
+      "applicationSubCategory": "Text to speech",
+      "operatingSystem": "Chrome, Edge, Brave, Opera, Firefox 109+, Safari 26+",
+      "softwareVersion": "3.2.0",
+      "license": "https://opensource.org/licenses/MIT",
+      "isAccessibleForFree": true,
+      "image": "https://www.0xsiddhant.com/images/sonorus-player-1280.webp",
+      "screenshot": "https://www.0xsiddhant.com/images/sonorus-player-1280.webp",
+      "featureList": [
+        "Speaker icon appears next to selected text, with no right-click needed",
+        "Right-click Read aloud with Sonorus menu item, which also reads selections in Chrome's PDF viewer",
+        "Floating, draggable pill player with play, pause and stop",
+        "Voice picker with a live preview",
+        "Playback speed from 0.5x to 2x",
+        "Reads text in iframes, shadow DOM web components and Chrome's PDF viewer",
+        "Per-site blocking",
+        "No account and no data collected",
+        "Works offline with the operating system's own voices"
+      ],
+      "keywords": "text to speech extension, read aloud extension, Chrome text to speech, read selected text aloud, read PDF aloud, TTS browser extension, Web Speech API, accessibility, Firefox text to speech, Safari text to speech",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "author": { "@id": "https://www.0xsiddhant.com/#person" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.0xsiddhant.com/#person",
+      "name": "Siddhant Kumar",
+      "alternateName": "0xSiddhant",
+      "jobTitle": "Senior Mobile Engineer",
+      "url": "https://www.0xsiddhant.com/",
+      "sameAs": ["https://github.com/0xSiddhant", "https://x.com/0x_Siddhant", "https://linkedin.com/in/siddhantkr"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.0xsiddhant.com/#website",
+      "url": "https://www.0xsiddhant.com/",
+      "name": "0xSiddhant"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.0xsiddhant.com/projects/sonorus/#faq",
+      "url": "https://www.0xsiddhant.com/projects/sonorus/#faq",
+      "isPartOf": {
+        "@id": "https://www.0xsiddhant.com/projects/sonorus/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I make Chrome read selected text aloud?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Install Sonorus from the Chrome Web Store, select the text you want to hear, and click the speaker icon that appears beside it. You can also right-click the selection and choose Read aloud with Sonorus. A floating player lets you pause, stop and change the voice or speed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Sonorus free? Do I need an account?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sonorus is free and open source under the MIT License. There's no account or sign-up, and it collects no data."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Sonorus work offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, with your operating system's own voices. Sonorus speaks with the voices your browser provides: system voices work with no connection, while Chrome's voices whose names start with \"Google\" are generated online by Chrome."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which browsers does Sonorus support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Chrome, Edge, Brave and Opera, installed from the Chrome Web Store. Firefox 109 and later and Safari 26 and later are supported too, loaded from the source on GitHub."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Sonorus read PDFs aloud?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, in Chrome. Select text in Chrome's built-in PDF viewer, right-click it and choose Read aloud with Sonorus. It also reads text inside embedded frames and web components."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I change the voice and the reading speed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Choose from any voice installed in your browser and system, with a live preview, and set the speed anywhere from 0.5× to 2×."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I turn Sonorus off on certain websites?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Add a site to Blocked Sites in Sonorus's settings and the speaker icon won't appear there."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is it called Sonorus?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It's named after the spell from Harry Potter that makes a witch or wizard's voice louder."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="preload" href="/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/fonts/geist-mono-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/css/site.css" />
+<script src="/js/faq.js" defer></script>
+</head>
+<body id="top">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-out" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9" /></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6" /></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></symbol>
+  <symbol id="i-cursor" viewBox="0 0 24 24"><path d="M4 7V5a1 1 0 0 1 1-1h2M17 4h2a1 1 0 0 1 1 1v2M20 17v2a1 1 0 0 1-1 1h-2M7 20H5a1 1 0 0 1-1-1v-2" /><path d="M8 9h8M8 12h8M8 15h5" /></symbol>
+  <symbol id="i-pill" viewBox="0 0 24 24"><rect x="2" y="8" width="20" height="8" rx="4" /><path d="M8 10.5v3l2.5-1.5z" /><path d="M14 12h4" /></symbol>
+  <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0" /><circle cx="16" cy="6" r="2" /><circle cx="10" cy="12" r="2" /><circle cx="18" cy="18" r="2" /></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z" /><path d="M14 3v5h5M9 13h6M9 17h4" /></symbol>
+  <symbol id="i-block" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" /><path d="M5.6 5.6l12.8 12.8" /></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2" /><path d="M8 11V8a4 4 0 0 1 8 0v3" /></symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="nav" aria-label="Primary">
+  <div class="wrap nav-in">
+    <a class="brand" href="/"><span class="avatar" aria-hidden="true">SK</span>Siddhant Kumar</a>
+    <div class="nav-links">
+      <a class="navlink" href="/#experience">Experience</a>
+      <a class="navlink" href="/#projects">Projects</a>
+      <a class="navlink" href="/#toolbox">Toolbox</a>
+      <a class="btn" href="/#contact">Get in touch</a>
+    </div>
+  </div>
+</nav>
+
+<main id="main">
+
+<header class="wrap p-hero">
+  <nav aria-label="Breadcrumb">
+    <ol class="crumbs">
+      <li><a href="/">Home</a></li>
+      <li><a href="/#projects">Projects</a></li>
+      <li><span aria-current="page">Sonorus</span></li>
+    </ol>
+  </nav>
+  <div class="p-head">
+    <div class="meta"><span class="kind">Browser extension · v3.2.0</span><span class="status">Published</span></div>
+  </div>
+  <h1><span class="p-name">Sonorus</span> <span class="p-what">Select any text. Hear it instantly.</span></h1>
+  <p class="p-lede">Sonorus is a free text-to-speech extension for your browser. Select text on any web page, click the speaker icon that appears, and a floating pill player reads it aloud in the voice and at the speed you choose. It works on PDFs, embedded frames and web components, needs no account, and collects no data.</p>
+  <ul class="platforms" aria-label="At a glance">
+    <li class="primary"><span class="dot" aria-hidden="true"></span>Chrome · Edge · Brave · Opera</li>
+    <li>Firefox 109+</li>
+    <li>Safari 26+</li>
+    <li>Manifest V3</li>
+    <li>Open source · MIT</li>
+  </ul>
+  <div class="hero-ctas">
+    <a class="btn btn-lg" href="https://chromewebstore.google.com/detail/sonorus/dfoaejphkodaliddeobfiaicapagjmba" target="_blank" rel="noopener">Get it on the Chrome Web Store<svg class="ic" width="16" height="16" aria-hidden="true"><use href="#i-out" /></svg></a>
+    <a class="ghost btn-lg" href="https://github.com/0xSiddhant/sonorus" target="_blank" rel="noopener">View on GitHub<svg class="ic" width="14" height="14" aria-hidden="true"><use href="#i-out" /></svg></a>
+  </div>
+
+  <div class="showcase">
+    <div class="showcase-wide">
+      <img src="/images/sonorus-player-1280.webp" srcset="/images/sonorus-player-640.webp 640w, /images/sonorus-player-1280.webp 1280w" sizes="(min-width: 1080px) 980px, 86vw" alt="Sonorus reading a highlighted Wikipedia paragraph aloud with its floating pill player" width="1280" height="800" decoding="async" />
+    </div>
+  </div>
+</header>
+
+<section id="features" class="wrap p-sec" aria-labelledby="features-h">
+  <h2 id="features-h" class="h2">What Sonorus does</h2>
+  <p class="lede">Read-aloud for the text you actually want to hear: a sentence, a paragraph, or a passage in a PDF, right where you're reading it.</p>
+  <div class="grid feats">
+    <article class="feat">
+      <span class="tile" aria-hidden="true"><svg class="ic ic-thin" width="20" height="20"><use href="#i-cursor" /></svg></span>
+      <h3>Select and listen</h3>
+      <p class="desc">A speaker icon appears next to your selection, so there's no right-click needed. Prefer menus? Right-click and choose Read aloud with Sonorus.</p>
+    </article>
+    <article class="feat">
+      <span class="tile" aria-hidden="true"><svg class="ic ic-thin" width="20" height="20"><use href="#i-pill" /></svg></span>
+      <h3>A player that floats</h3>
+      <p class="desc">A small pill player with play, pause and stop stays on the page while you read. Drag it anywhere it's out of the way.</p>
+    </article>
+    <article class="feat">
+      <span class="tile" aria-hidden="true"><svg class="ic ic-thin" width="20" height="20"><use href="#i-sliders" /></svg></span>
+      <h3>Your voice, your speed</h3>
+      <p class="desc">Pick any voice your browser and system offer, with a live preview, and set the speed from 0.5× to 2×.</p>
+    </article>
+    <article class="feat">
+      <span class="tile" aria-hidden="true"><svg class="ic ic-thin" width="20" height="20"><use href="#i-doc" /></svg></span>
+      <h3>Works where text hides</h3>
+      <p class="desc">Reads text you select inside embedded frames, inside web components that use the shadow DOM, and in Chrome's built-in PDF viewer through the right-click menu.</p>
+    </article>
+    <article class="feat">
+      <span class="tile" aria-hidden="true"><svg class="ic ic-thin" width="20" height="20"><use href="#i-block" /></svg></span>
+      <h3>Off where you want it off</h3>
+      <p class="desc">Block Sonorus on any site where you don't want the speaker icon, and it stays quiet there.</p>
+    </article>
+    <article class="feat">
+      <span class="tile" aria-hidden="true"><svg class="ic ic-thin" width="20" height="20"><use href="#i-lock" /></svg></span>
+      <h3>Private by design</h3>
+      <p class="desc">No account, no sign-up, and no data collected. Speech comes from the voices built into your browser and operating system, so with your system's voices it works offline.</p>
+    </article>
+  </div>
+</section>
+
+<section id="install" class="wrap p-sec" aria-labelledby="install-h">
+  <h2 id="install-h" class="h2">Install it</h2>
+  <ol class="grid steps">
+    <li>
+      <span class="num">Chrome · Edge · Brave · Opera</span>
+      <h3>Chromium browsers, from the Chrome Web Store</h3>
+      <p class="desc">Open <a href="https://chromewebstore.google.com/detail/sonorus/dfoaejphkodaliddeobfiaicapagjmba" target="_blank" rel="noopener">Sonorus on the Chrome Web Store</a> and add it. Edge asks you to allow extensions from other stores first.</p>
+    </li>
+    <li>
+      <span class="num">Firefox 109+</span>
+      <h3>Firefox, from the source</h3>
+      <p class="desc">Clone the repo, run <code>npm install &amp;&amp; npm run dev:firefox</code>, then load <code>dev-firefox/</code> from <code>about:debugging</code> as a temporary add-on.</p>
+    </li>
+    <li>
+      <span class="num">Safari 26+</span>
+      <h3>Safari, from the source</h3>
+      <p class="desc">Run <code>npm install &amp;&amp; npm run build</code>, then add <code>dist/chrome/</code> under Safari › Settings › Developer › Add Temporary Extension. For a build that stays after you quit, generate the Xcode app wrapper.</p>
+    </li>
+  </ol>
+  <p class="note">Using it: select text on a page, click the 🔊 icon, and control playback from the pill player.</p>
+</section>
+
+<section id="compare" class="wrap p-sec" aria-labelledby="compare-h">
+  <h2 id="compare-h" class="h2">How Sonorus compares</h2>
+  <p class="lede">Browsers and apps read text aloud in different ways. Here's how the common options work, and when each one is the better pick.</p>
+  <div class="card table-card">
+    <table class="cmp">
+      <thead>
+        <tr><th scope="col">Tool</th><th scope="col">How it works</th><th scope="col">Pick it when</th></tr>
+      </thead>
+      <tbody>
+        <tr class="self">
+          <th scope="row">Sonorus</th>
+          <td data-label="How it works">Reads exactly the text you select, in place, from a floating player. It uses the voices already on your device.</td>
+          <td data-label="Pick it when">You want quick, private read-aloud for a sentence, a paragraph or a PDF passage without leaving the page, in a Chromium browser, Firefox or Safari.</td>
+        </tr>
+        <tr>
+          <th scope="row">Microsoft Edge Read aloud</th>
+          <td data-label="How it works">Built into Edge. It reads pages, PDFs and selected text, with natural-sounding voices when you're online.</td>
+          <td data-label="Pick it when">You use Edge and want to listen to a whole article or document.</td>
+        </tr>
+        <tr>
+          <th scope="row">Chrome Reading mode</th>
+          <td data-label="How it works">Opens a simplified copy of the page in Chrome's side panel, which can read it aloud.</td>
+          <td data-label="Pick it when">You want a distraction-free view of a long article, read from the top.</td>
+        </tr>
+        <tr>
+          <th scope="row">Speechify and other cloud readers</th>
+          <td data-label="How it works">AI voices generated online, with apps that sync across your devices. They need an account, and the most natural voices are paid.</td>
+          <td data-label="Pick it when">You listen for hours a day and want the most lifelike voices.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="cmp-note">Details about other tools come from their public documentation, as of December 2026, and can vary by browser version and region.</p>
+</section>
+
+<section id="faq" class="wrap p-sec" aria-labelledby="faq-h">
+  <h2 id="faq-h" class="h2">Questions</h2>
+  <div class="faq">
+    <div class="faq-item">
+      <h3>How do I make Chrome read selected text aloud?</h3>
+      <div class="ans"><p>Install Sonorus from the Chrome Web Store, select the text you want to hear, and click the speaker icon that appears beside it. You can also right-click the selection and choose Read aloud with Sonorus. A floating player lets you pause, stop and change the voice or speed.</p></div>
+    </div>
+    <div class="faq-item">
+      <h3>Is Sonorus free? Do I need an account?</h3>
+      <div class="ans"><p>Sonorus is free and open source under the MIT License. There's no account or sign-up, and it collects no data.</p></div>
+    </div>
+    <div class="faq-item">
+      <h3>Does Sonorus work offline?</h3>
+      <div class="ans"><p>Yes, with your operating system's own voices. Sonorus speaks with the voices your browser provides: system voices work with no connection, while Chrome's voices whose names start with "Google" are generated online by Chrome.</p></div>
+    </div>
+    <div class="faq-item">
+      <h3>Which browsers does Sonorus support?</h3>
+      <div class="ans"><p>Chrome, Edge, Brave and Opera, installed from the Chrome Web Store. Firefox 109 and later and Safari 26 and later are supported too, loaded from the source on GitHub.</p></div>
+    </div>
+    <div class="faq-item">
+      <h3>Can Sonorus read PDFs aloud?</h3>
+      <div class="ans"><p>Yes, in Chrome. Select text in Chrome's built-in PDF viewer, right-click it and choose Read aloud with Sonorus. It also reads text inside embedded frames and web components.</p></div>
+    </div>
+    <div class="faq-item">
+      <h3>Can I change the voice and the reading speed?</h3>
+      <div class="ans"><p>Yes. Choose from any voice installed in your browser and system, with a live preview, and set the speed anywhere from 0.5× to 2×.</p></div>
+    </div>
+    <div class="faq-item">
+      <h3>Can I turn Sonorus off on certain websites?</h3>
+      <div class="ans"><p>Yes. Add a site to Blocked Sites in Sonorus's settings and the speaker icon won't appear there.</p></div>
+    </div>
+    <div class="faq-item">
+      <h3>Why is it called Sonorus?</h3>
+      <div class="ans"><p>It's named after the spell from Harry Potter that makes a witch or wizard's voice louder.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="more" class="wrap p-sec p-end" aria-labelledby="more-h">
+  <h2 id="more-h" class="h2">More projects</h2>
+  <div class="grid more">
+    <article class="mini lift">
+      <span class="stack">iOS library</span>
+      <h3>Cerebro</h3>
+      <p class="desc">A network inspector inside your iOS app: HTTP, WebSockets, Server-Sent Events, protobuf and your app's files.</p>
+      <a class="tlink stretched" href="/projects/cerebro/">More about Cerebro<svg class="ic" width="14" height="14" aria-hidden="true"><use href="#i-right" /></svg></a>
+    </article>
+    <article class="mini lift">
+      <span class="stack">Web app + LAN hub</span>
+      <h3>Bifrost</h3>
+      <p class="desc">A private hub for every device on your Wi-Fi: file transfer, a shared clipboard and a workbench of developer tools.</p>
+      <a class="tlink stretched" href="/projects/bifrost/">More about Bifrost<svg class="ic" width="14" height="14" aria-hidden="true"><use href="#i-right" /></svg></a>
+    </article>
+    <article class="mini lift">
+      <span class="stack">Hosted mock API</span>
+      <h3>Mock API</h3>
+      <p class="desc">Upload any JSON, get a URL, then make it slow, flaky or wrong with one query parameter.</p>
+      <a class="tlink stretched" href="/projects/mock-api/">More about Mock API<svg class="ic" width="14" height="14" aria-hidden="true"><use href="#i-right" /></svg></a>
+    </article>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-in">
+    <span>© 2026 Siddhant Kumar · 0xSiddhant</span>
+    <a href="/#projects">All projects</a>
+    <a href="#top">Back to top<svg class="ic" width="14" height="14" aria-hidden="true"><use href="#i-up" /></svg></a>
+  </div>
+</footer>
+
+</body>
+</html>

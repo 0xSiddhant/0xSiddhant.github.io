@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Mock API — Mock JSON API with Delays &amp; Errors · 0xSiddhant</title>
+<meta name="description" content="Free mock API for testing apps: upload JSON, get a URL, then add delays, HTTP errors, random failures or retry sequences with one query parameter. No account." />
+<meta name="author" content="Siddhant Kumar" />
+<link rel="canonical" href="https://www.0xsiddhant.com/projects/mock-api/" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<meta name="color-scheme" content="dark" />
+<meta name="theme-color" content="#0E0F13" />
+
+<!-- Link previews -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="0xSiddhant" />
+<meta property="og:title" content="Mock API — make your API fail, on purpose" />
+<meta property="og:description" content="Upload any JSON, get a URL, then make it slow, flaky or wrong with one query parameter. Test loading states, error screens and retry logic. No account." />
+<meta property="og:url" content="https://www.0xsiddhant.com/projects/mock-api/" />
+<meta property="og:image" content="https://www.0xsiddhant.com/images/og/mock-api.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Mock API: example requests with delay, flaky, status and sequence query parameters" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@0x_Siddhant" />
+<meta name="twitter:creator" content="@0x_Siddhant" />
+<meta name="twitter:title" content="Mock API — make your API fail, on purpose" />
+<meta name="twitter:description" content="Upload any JSON, get a URL, then make it slow, flaky or wrong with one query parameter. Test loading states, error screens and retry logic. No account." />
+<meta name="twitter:image" content="https://www.0xsiddhant.com/images/og/mock-api.png" />
+<meta name="twitter:image:alt" content="Mock API: example requests with delay, flaky, status and sequence query parameters" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.0xsiddhant.com/projects/mock-api/#webpage",
+      "url": "https://www.0xsiddhant.com/projects/mock-api/",
+      "name": "Mock API — Mock JSON API with Delays & Errors",
+      "description": "Mock API is a free hosted mock server for testing apps. Upload JSON, get a URL, then add delays, HTTP errors, random failures or retry sequences with one query parameter, with no account.",
+      "inLanguage": "en",
+      "isPartOf": { "@id": "https://www.0xsiddhant.com/#website" },
+      "about": { "@id": "https://www.0xsiddhant.com/projects/mock-api/#software" },
+      "mainEntity": { "@id": "https://www.0xsiddhant.com/projects/mock-api/#software" },
+      "breadcrumb": { "@id": "https://www.0xsiddhant.com/projects/mock-api/#breadcrumb" },
+      "primaryImageOfPage": { "@type": "ImageObject", "url": "https://www.0xsiddhant.com/images/og/mock-api.png", "width": 1200, "height": 630 },
+      "author": { "@id": "https://www.0xsiddhant.com/#person" },
+      "datePublished": "2026-12-04",
+      "dateModified": "2026-12-04"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.0xsiddhant.com/projects/mock-api/#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.0xsiddhant.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Projects", "item": "https://www.0xsiddhant.com/#projects" },
+        { "@type": "ListItem", "position": 3, "name": "Mock API", "item": "https://www.0xsiddhant.com/projects/mock-api/" }
+      ]
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://www.0xsiddhant.com/projects/mock-api/#software",
+      "name": "Mock API",
+      "description": "A hosted mock API server for testing clients against controlled responses. Upload any JSON to get an unguessable URL, then shape every response with query parameters: delay, forced HTTP errors, random failures, scripted retry sequences, custom headers and CORS failures. Includes echo and blackhole endpoints and paginated sample data. No account needed.",
+      "url": "https://mock.0xsiddhant.com/",
+      "mainEntityOfPage": "https://www.0xsiddhant.com/projects/mock-api/",
+      "applicationCategory": "DeveloperApplication",
+      "applicationSubCategory": "API mocking and testing",
+      "operatingSystem": "Any",
+      "browserRequirements": "Any HTTP client",
+      "isAccessibleForFree": true,
+      "image": "https://www.0xsiddhant.com/images/og/mock-api.png",
+      "featureList": [
+        "Upload any JSON and get back an unguessable URL",
+        "Update or delete a mock with its delete token",
+        "delay query parameter to slow any response, up to 10 seconds",
+        "status query parameter to force any standard 4xx or 5xx error",
+        "flaky query parameter to fail a fraction of requests at random",
+        "sequence query parameter to script consecutive responses for retry and backoff testing",
+        "header_ query parameters to add custom response headers",
+        "cors=off to test CORS failures",
+        "/echo reflects the method, headers, query and body it received",
+        "/blackhole accepts any method and returns a random success response",
+        "Paginated sample data: users, products, orders, flights and stocks",
+        "ETag, If-None-Match and If-Match on mocks",
+        "OpenAPI 3.1 specification",
+        "Uploads expire after 24 hours"
+      ],
+      "keywords": "mock API, mock JSON API, fake REST API, mock server, simulate API errors, simulate slow API, API delay, flaky API testing, retry backoff testing, HTTP status code testing, chaos testing, echo endpoint, OpenAPI",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "author": { "@id": "https://www.0xsiddhant.com/#person" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.0xsiddhant.com/#person",
+      "name": "Siddhant Kumar",
+      "alternateName": "0xSiddhant",
+      "jobTitle": "Senior Mobile Engineer",
+      "url": "https://www.0xsiddhant.com/",
+      "sameAs": ["https://github.com/0xSiddhant", "https://x.com/0x_Siddhant", "https://linkedin.com/in/siddhantkr"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.0xsiddhant.com/#website",
+      "url": "https://www.0xsiddhant.com/",
+      "name": "0xSiddhant"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.0xsiddhant.com/projects/mock-api/#faq",
+      "url": "https://www.0xsiddhant.com/projects/mock-api/#faq",
+      "isPartOf": {
+        "@id": "https://www.0xsiddhant.com/projects/mock-api/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I test my app's loading state against a slow API?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Add ?delay= with a number of milliseconds to any Mock API URL. For example, ?delay=3000 waits three seconds before answering. Delays go up to 10 seconds; longer values are clamped to 10."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I simulate a 500 or 503 error from an API?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Add ?status= with any standard 4xx or 5xx code, such as ?status=503. You get that status with a JSON error body holding a matching code and message. Add &header_Retry-After=30 to send a Retry-After header with it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I test retry and backoff logic?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use ?sequence=500,503,ok. The first call returns 500, the second 503, and every call after that returns the normal response. The server does the counting, so your client just retries the same request, and each response carries X-Mock-Sequence, such as 2/3."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I simulate a flaky, unreliable API?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Add ?flaky=0.3 to fail about 30% of requests at random, with a 500 or the status you choose. Injected failures carry X-Mock-Injected-Failure: true, so your tests can tell them apart from real errors."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need an account, and how long do mocks last?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There's no account. Uploading returns a URL and a delete token. A mock lasts 24 hours from its last upload or update, and the token lets you update or delete it before then."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a web app call Mock API from the browser?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. CORS is on by default and preflight requests are answered, so a web app on any origin can upload, fetch, update and delete. Add ?cors=off to test how your app handles a request the browser blocks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there an OpenAPI spec?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The OpenAPI 3.1 spec is at mock.0xsiddhant.com/openapi.json, with a browsable reference at /docs.html. Import it into Postman, Insomnia or any OpenAPI tool."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the limits?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Request bodies up to 2 MB, 30 uploads or updates a minute for each IP address, and delays up to 10 seconds. Reads aren't rate-limited."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="preload" href="/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/fonts/geist-mono-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/css/site.css" />
+<script src="/js/faq.js" defer></script>
+</head>
+<body id="top">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-out" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9" /></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6" /></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></symbol>
+  <symbol id="i-feather" viewBox="0 0 24 24"><path d="M20 4C12 4 6 10 6 18v2" /><path d="M6 14h7M9 10h7" /></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z" /><path d="M9 12l2 2 4-4" /></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7" /></symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="nav" aria-label="Primary">
+  <div class="wrap nav-in">
+    <a class="brand" href="/"><span class="avatar" aria-hidden="true">SK</span>Siddhant Kumar</a>
+    <div class="nav-links">
+      <a class="navlink" href="/#experience">Experience</a>
+      <a class="navlink" href="/#projects">Projects</a>
+      <a class="navlink" href="/#toolbox">Toolbox</a>
+      <a class="btn" href="/#contact">Get in touch</a>
+    </div>
+  </div>
+</nav>
+
+<main id="main">
+
+<header class="wrap p-hero">
+  <nav aria-label="Breadcrumb">
+    <ol class="crumbs">
+      <li><a href="/">Home</a></li>
+      <li><a href="/#projects">Projects</a></li>
+      <li><span aria-current="page">Mock API</span></li>
+    </ol>
+  </nav>
+  <div class="p-head">
+    <div class="meta"><span class="kind">Hosted mock API</span><span class="status">Live</span></div>
+  </div>
+  <h1><span class="p-name">Mock API</span> <span class="p-what">Make your API fail — on purpose</span></h1>
+  <p class="p-lede">Mock API is a free mock server for testing apps against slow, flaky and failing APIs. Upload any JSON, get a URL back, then add one query parameter to delay it, force an HTTP error, fail a share of requests at random, or script a sequence for your retry logic. Test loading states and error screens before your users find them — no account needed.</p>
+  <ul class="platforms" aria-label="At a glance">
+    <li class="primary"><span class="dot" aria-hidden="true"></span>Free · no sign-up</li>
+    <li>Any HTTP client</li>
+    <li>Browser-ready CORS</li>
+    <li>OpenAPI 3.1</li>
+  </ul>
+  <div class="hero-ctas">
+    <a class="btn btn-lg" href="https://mock.0xsiddhant.com/" target="_blank" rel="noopener">Try it live<svg class="ic" width="16" height="16" aria-hidden="true"><use href="#i-out" /></svg></a>
+    <a class="ghost btn-lg" href="https://mock.0xsiddhant.com/docs.html" target="_blank" rel="noopener">API reference<svg class="ic" width="14" height="14" aria-hidden="true"><use href="#i-out" /></svg></a>
+  </div>
+
+  <div class="showcase">
+    <div class="terms">
+      <div class="term" role="img" aria-label="Example Mock API requests with delay, flaky, status and sequence parameters">
+        <div class="term-bar"><i></i><i></i><i></i>mock.0xsiddhant.com</div>
+        <div class="term-body">
+          <div><span class="verb">POST</span><span>/upload</span></div>
+          <div><span class="verb">GET</span><span>/mock/:id?<span class="flag">delay</span>=2000</span></div>
+          <div><span class="verb">GET</span><span>/mock/:id?<span class="flag">flaky</span>=0.3</span></div>
+          <div><span class="verb">GET</span><span>/mock/:id?<span class="flag">status</span>=503</span></div>
+          <div><span class="verb">GET</span><span>/mock/:id?<span class="flag">sequence</span>=500,ok</span></div>
+          <div><span class="verb">ANY</span><span>/echo</span></div>
+        </div>
+      </div>
+      <div class="term">
+        <div class="term-bar"><i></i><i></i><i></i>GET /api/v1/users?delay=1500&amp;status=401</div>
+<pre class="code"><code><span class="c">HTTP/2 401</span>
+{
+  <span class="t">"success"</span>: <span class="k">false</span>,
+  <span class="t">"error"</span>: {
+    <span class="t">"code"</span>: <span class="s">"UNAUTHORIZED"</span>,
+    <span class="t">"message"</span>: <span class="s">"Authentication is…"</span>
+  },
+  <span class="t">"meta"</span>: { <span class="t">"request_id"</span>: <span class="s">"3ff1…"</span> }
+}</code></pre>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="parameters" class="wrap p-sec" aria-labelledby="params-h">
+  <h2 id="params-h" class="h2">Shape any response with a query parameter</h2>
+  <p class="lede">These work on every route, your uploads and the sample data alike, and combine freely.</p>
+  <div class="card table-card">
+    <table class="cmp">
+      <thead>
+        <tr><th scope="col">Parameter</th><th scope="col">Example</th><th scope="col">What it does</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row"><code>delay</code></th>
+          <td data-label="Example"><code>?delay=3000</code></td>
+          <td data-label="What it does">Waits that many milliseconds before answering, up to 10 seconds. Test spinners, skeletons and timeouts.</td>
+        </tr>
+        <tr>
+          <th scope="row"><code>status</code></th>
+          <td data-label="Example"><code>?status=401</code></td>
+          <td data-label="What it does">Returns that 4xx or 5xx error instead, with a matching error code and message in the body.</td>
+        </tr>
+        <tr>
+          <th scope="row"><code>flaky</code></th>
+          <td data-label="Example"><code>?flaky=0.2</code></td>
+          <td data-label="What it does">Fails that share of requests at random, with <code>status</code> if you set it and 500 if you don't. Injected failures carry <code>X-Mock-Injected-Failure: true</code>.</td>
+        </tr>
+        <tr>
+          <th scope="row"><code>sequence</code></th>
+          <td data-label="Example"><code>?sequence=500,503,ok</code></td>
+          <td data-label="What it does">One step per call: 500, then 503, then the normal response from then on. Each answer carries <code>X-Mock-Sequence</code>, such as <code>2/3</code>.</td>
+        </tr>
+        <tr>
+          <th scope="row"><code>sequence_key</code>, <code>sequence_reset</code></th>
+          <td data-label="Example"><code>?sequence_key=checkout</code></td>
+          <td data-label="What it does">Share one sequence across URLs and clients, or start it over.</td>
+        </tr>
+        <tr>
+          <th scope="row"><code>header_&lt;Name&gt;</code></th>
+          <td data-label="Example"><code>?header_Retry-After=30</code></td>
+          <td data-label="What it does">Adds any safe response header, up to 20 per request, including on forced errors.</td>
+        </tr>
+        <tr>
+          <th scope="row"><code>cors</code></th>
+          <td data-label="Example"><code>?cors=off</code></td>
+          <td data-label="What it does">Removes the CORS headers so the browser blocks the request, to test how your web app handles it.</td>
+        </tr>
+        <tr>
+          <th scope="row"><code>page</code>, <code>limit</code></th>
+          <td data-label="Example"><code>?page=2&amp;limit=10</code></td>
+          <td data-label="What it does">Paginates the sample-data lists, with links to the next and previous pages.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="endpoints" class="wrap p-sec" aria-labelledby="endpoints-h">
+  <h2 id="endpoints-h" class="h2">Endpoints</h2>
+  <p class="lede">Your own mocks, plus endpoints for seeing what your app really sends and sample data to build against.</p>
+  <div class="card table-card">
+    <table class="cmp">
+      <thead>
+        <tr><th scope="col">Route</th><th scope="col">Method</th><th scope="col">What it does</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row"><code>/upload</code></th>
+          <td data-label="Method">POST</td>
+          <td data-label="What it does">Stores any JSON body and returns its URL, expiry and a delete token.</td>
+        </tr>
+        <tr>
+          <th scope="row"><code>/mock/:id</code></th>
+          <td data-label="Method">GET · PUT · DELETE</td>
+          <td data-label="What it does">Returns your JSON exactly as uploaded, with an <code>ETag</code>. Replace or delete it with the delete token.</td>
+        </tr>
+        <tr>
+          <th scope="row"><code>/echo</code></th>
+          <td data-label="Method">Any</td>
+          <td data-label="What it does">Reflects back the method, headers, query and body it received, so you can see what your app really sends.</td>
+        </tr>
+        <tr>
+          <th scope="row"><code>/blackhole</code></th>
+          <td data-label="Method">Any</td>
+          <td data-label="What it does">Accepts anything and returns a random standard success response. Nothing is stored.</td>
+        </tr>
+        <tr>
+          <th scope="row"><code>/api/v1/users</code>, <code>/products</code>, <code>/orders</code></th>
+          <td data-label="Method">GET</td>
+          <td data-label="What it does">Nested sample data, whole or paginated.</td>
+        </tr>
+        <tr>
+          <th scope="row"><code>/api/v1/flights</code>, <code>/stocks</code></th>
+          <td data-label="Method">GET</td>
+          <td data-label="What it does">Larger generated sets: 140 flights from New York (JFK) to Los Angeles (LAX), and 100 US stock listings with daily price moves.</td>
+        </tr>
+        <tr>
+          <th scope="row"><code>/whoami</code>, <code>/health</code></th>
+          <td data-label="Method">GET</td>
+          <td data-label="What it does">Your request's IP, headers and query, with credentials redacted, and the server's status.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="get-started" class="wrap p-sec" aria-labelledby="start-h">
+  <h2 id="start-h" class="h2">Try it in three calls</h2>
+  <ol class="grid steps code-steps">
+    <li>
+      <span class="num">01</span>
+      <h3>Upload your JSON</h3>
+      <p class="desc">You get back its URL and a delete token. Keep the token: only its hash is stored, and it's the only way to update or delete the mock.</p>
+      <div class="term">
+        <div class="term-bar"><i></i><i></i><i></i>zsh</div>
+<pre class="code"><code><span class="f">$</span> curl -X POST \
+  https://mock.0xsiddhant.com/upload \
+  -d <span class="s">'{"hello":"world"}'</span>
+<span class="c"># → data.url, data.delete_token</span></code></pre>
+      </div>
+    </li>
+    <li>
+      <span class="num">02</span>
+      <h3>Make it slow or broken</h3>
+      <p class="desc">Point your app at the URL — <code>$URL</code> here — and add a parameter. Change it whenever you like: nothing to redeploy, nothing to configure.</p>
+      <div class="term">
+        <div class="term-bar"><i></i><i></i><i></i>zsh</div>
+<pre class="code"><code><span class="f">$</span> curl <span class="s">"$URL?delay=2000"</span>
+<span class="f">$</span> curl <span class="s">"$URL?status=503"</span>
+<span class="f">$</span> curl <span class="s">"$URL?flaky=0.3"</span></code></pre>
+      </div>
+    </li>
+    <li>
+      <span class="num">03</span>
+      <h3>Test your retries</h3>
+      <p class="desc">The server counts the calls, so your client just retries the same request and sees each step in turn.</p>
+      <div class="term">
+        <div class="term-bar"><i></i><i></i><i></i>zsh</div>
+<pre class="code"><code><span class="f">$</span> curl <span class="s">"$URL?sequence=500,503,ok"</span>
+<span class="c"># 500, then 503, then your JSON</span></code></pre>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<section id="built" class="wrap p-sec" aria-labelledby="built-h">
+  <h2 id="built-h" class="h2">Built to stay up</h2>
+  <div class="grid feats">
+    <article class="feat">
+      <span class="tile" aria-hidden="true"><svg class="ic ic-thin" width="20" height="20"><use href="#i-feather" /></svg></span>
+      <h3>Zero runtime dependencies</h3>
+      <p class="desc">Plain Node.js — <code>http</code>, <code>fs</code> and <code>crypto</code> — in TypeScript, run directly with Node's built-in type stripping. No framework and no build step, with 202 tests against a real server.</p>
+    </article>
+    <article class="feat">
+      <span class="tile" aria-hidden="true"><svg class="ic ic-thin" width="20" height="20"><use href="#i-shield" /></svg></span>
+      <h3>Safe to leave public</h3>
+      <p class="desc">Unguessable 128-bit IDs, delete tokens stored hashed, per-IP rate limits on writes, storage caps and timeouts. Mocks are always served as JSON, so the service can't host pages or scripts.</p>
+    </article>
+    <article class="feat">
+      <span class="tile" aria-hidden="true"><svg class="ic ic-thin" width="20" height="20"><use href="#i-check" /></svg></span>
+      <h3>Honest HTTP</h3>
+      <p class="desc">Nothing is cached unless you ask. Mocks send an <code>ETag</code> for <code>If-None-Match</code> (304) and <code>If-Match</code> (412), browser preflights are answered, and every response has a request ID.</p>
+    </article>
+  </div>
+</section>
+
+<section id="compare" class="wrap p-sec" aria-labelledby="compare-h">
+  <h2 id="compare-h" class="h2">How Mock API compares</h2>
+  <p class="lede">There are plenty of ways to fake an API. Here's how the common ones work, and when each one is the better pick.</p>
+  <div class="card table-card">
+    <table class="cmp">
+      <thead>
+        <tr><th scope="col">Tool</th><th scope="col">How it works</th><th scope="col">Pick it when</th></tr>
+      </thead>
+      <tbody>
+        <tr class="self">
+          <th scope="row">Mock API</th>
+          <td data-label="How it works">Upload your own JSON and get a URL. Make any request slow, failing, flaky or sequenced by adding a query parameter.</td>
+          <td data-label="Pick it when">You want your real payload to misbehave in a running app or a test, with no account and nothing to set up.</td>
+        </tr>
+        <tr>
+          <th scope="row">JSONPlaceholder</th>
+          <td data-label="How it works">A free fake REST API with fixed sample data, such as posts, comments, users and todos.</td>
+          <td data-label="Pick it when">You need realistic JSON fast and don't mind its shape.</td>
+        </tr>
+        <tr>
+          <th scope="row">httpbin</th>
+          <td data-label="How it works">Endpoints that echo your request back, or answer with the status code or delay you ask for.</td>
+          <td data-label="Pick it when">You're testing an HTTP client's behaviour rather than your own payloads.</td>
+        </tr>
+        <tr>
+          <th scope="row">Beeceptor</th>
+          <td data-label="How it works">A hosted mock server with rules, delays and custom status codes, managed in a dashboard. Free endpoints are public, with a daily request limit.</td>
+          <td data-label="Pick it when">You want rule-based mocks shared across a team, and a paid plan is fine for more traffic.</td>
+        </tr>
+        <tr>
+          <th scope="row">WireMock, json-server, Prism</th>
+          <td data-label="How it works">Mock servers you run yourself, from files or an OpenAPI spec, on your machine or in CI.</td>
+          <td data-label="Pick it when">You want mocks versioned with your code, or tests that run offline.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="cmp-note">Details about other tools come from their public documentation, as of December 2026.</p>
+</section>
+
+<section id="faq" class="wrap p-sec" aria-labelledby="faq-h">
+  <h2 id="faq-h" class="h2">Questions</h2>
+  <div class="faq">
+    <div class="faq-item">
+      <h3>How do I test my app's loading state against a slow API?</h3>
+      <div class="ans"><p>Add <code>?delay=</code> with a number of milliseconds to any Mock API URL. For example, <code>?delay=3000</code> waits three seconds before answering. Delays go up to 10 seconds; longer values are clamped to 10.</p></div>
+    </div>
+    <div class="faq-item">
+      <h3>How do I simulate a 500 or 503 error from an API?</h3>
+      <div class="ans"><p>Add <code>?status=</code> with any standard 4xx or 5xx code, such as <code>?status=503</code>. You get that status with a JSON error body holding a matching code and message. Add <code>&amp;header_Retry-After=30</code> to send a <code>Retry-After</code> header with it.</p></div>
+    </div>
+    <div class="faq-item">
+      <h3>How do I test retry and backoff logic?</h3>
+      <div class="ans"><p>Use <code>?sequence=500,503,ok</code>. The first call returns 500, the second 503, and every call after that returns the normal response. The server does the counting, so your client just retries the same request, and each response carries <code>X-Mock-Sequence</code>, such as <code>2/3</code>.</p></div>
+    </div>
+    <div class="faq-item">
+      <h3>How do I simulate a flaky, unreliable API?</h3>
+      <div class="ans"><p>Add <code>?flaky=0.3</code> to fail about 30% of requests at random, with a 500 or the <code>status</code> you choose. Injected failures carry <code>X-Mock-Injected-Failure: true</code>, so your tests can tell them apart from real errors.</p></div>
+    </div>
+    <div class="faq-item">
+      <h3>Do I need an account, and how long do mocks last?</h3>
+      <div class="ans"><p>There's no account. Uploading returns a URL and a delete token. A mock lasts 24 hours from its last upload or update, and the token lets you update or delete it before then.</p></div>
+    </div>
+    <div class="faq-item">
+      <h3>Can a web app call Mock API from the browser?</h3>
+      <div class="ans"><p>Yes. CORS is on by default and preflight requests are answered, so a web app on any origin can upload, fetch, update and delete. Add <code>?cors=off</code> to test how your app handles a request the browser blocks.</p></div>
+    </div>
+    <div class="faq-item">
+      <h3>Is there an OpenAPI spec?</h3>
+      <div class="ans"><p>Yes. The OpenAPI 3.1 spec is at <code>mock.0xsiddhant.com/openapi.json</code>, with a browsable reference at <code>/docs.html</code>. Import it into Postman, Insomnia or any OpenAPI tool.</p></div>
+    </div>
+    <div class="faq-item">
+      <h3>What are the limits?</h3>
+      <div class="ans"><p>Request bodies up to 2 MB, 30 uploads or updates a minute for each IP address, and delays up to 10 seconds. Reads aren't rate-limited.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="more" class="wrap p-sec p-end" aria-labelledby="more-h">
+  <h2 id="more-h" class="h2">More projects</h2>
+  <div class="grid more">
+    <article class="mini lift">
+      <span class="stack">iOS library</span>
+      <h3>Cerebro</h3>
+      <p class="desc">A network inspector inside your iOS app: HTTP, WebSockets, Server-Sent Events, protobuf and your app's files.</p>
+      <a class="tlink stretched" href="/projects/cerebro/">More about Cerebro<svg class="ic" width="14" height="14" aria-hidden="true"><use href="#i-right" /></svg></a>
+    </article>
+    <article class="mini lift">
+      <span class="stack">Web app + LAN hub</span>
+      <h3>Bifrost</h3>
+      <p class="desc">A private hub for every device on your Wi-Fi: file transfer, a shared clipboard and a workbench of developer tools.</p>
+      <a class="tlink stretched" href="/projects/bifrost/">More about Bifrost<svg class="ic" width="14" height="14" aria-hidden="true"><use href="#i-right" /></svg></a>
+    </article>
+    <article class="mini lift">
+      <span class="stack">Browser extension</span>
+      <h3>Sonorus</h3>
+      <p class="desc">Select any text on a web page and hear it instantly, with a floating, draggable player.</p>
+      <a class="tlink stretched" href="/projects/sonorus/">More about Sonorus<svg class="ic" width="14" height="14" aria-hidden="true"><use href="#i-right" /></svg></a>
+    </article>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-in">
+    <span>© 2026 Siddhant Kumar · 0xSiddhant</span>
+    <a href="/#projects">All projects</a>
+    <a href="#top">Back to top<svg class="ic" width="14" height="14" aria-hidden="true"><use href="#i-up" /></svg></a>
+  </div>
+</footer>
+
+</body>
+</html>
