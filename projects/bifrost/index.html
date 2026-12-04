@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Bifrost — Private LAN File Sharing &amp; Dev Tools · 0xSiddhant</title>
+<meta name="description" content="A free, self-hosted hub for your home network: send files between iPhone, Android and laptops, share a clipboard, and use JSON, YAML and Markdown tools." />
+<meta name="author" content="Siddhant Kumar" />
+<link rel="canonical" href="https://www.0xsiddhant.com/projects/bifrost/" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<meta name="color-scheme" content="dark" />
+<meta name="theme-color" content="#0E0F13" />
+
+<!-- Link previews -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="0xSiddhant" />
+<meta property="og:title" content="Bifrost — a private hub for every device on your Wi-Fi" />
+<meta property="og:description" content="Send files between every phone, tablet and laptop at home, share a clipboard, and open a workbench of developer tools. No cloud, no accounts." />
+<meta property="og:url" content="https://www.0xsiddhant.com/projects/bifrost/" />
+<meta property="og:image" content="https://www.0xsiddhant.com/images/og/bifrost.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Bifrost, a private hub for every device on your Wi-Fi, with a screenshot of its home screen" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@0x_Siddhant" />
+<meta name="twitter:creator" content="@0x_Siddhant" />
+<meta name="twitter:title" content="Bifrost — a private hub for every device on your Wi-Fi" />
+<meta name="twitter:description" content="Send files between every phone, tablet and laptop at home, share a clipboard, and open a workbench of developer tools. No cloud, no accounts." />
+<meta name="twitter:image" content="https://www.0xsiddhant.com/images/og/bifrost.png" />
+<meta name="twitter:image:alt" content="Bifrost, a private hub for every device on your Wi-Fi, with a screenshot of its home screen" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.0xsiddhant.com/projects/bifrost/#webpage",
+      "url": "https://www.0xsiddhant.com/projects/bifrost/",
+      "name": "Bifrost — Private LAN File Sharing & Dev Tools",
+      "description": "Bifrost is a free, self-hosted hub for a home network. It sends files between iPhone, Android and laptops, shares a clipboard, and offers JSON, YAML, XML and Markdown developer tools, with no cloud and no accounts.",
+      "inLanguage": "en",
+      "isPartOf": { "@id": "https://www.0xsiddhant.com/#website" },
+      "about": { "@id": "https://www.0xsiddhant.com/projects/bifrost/#software" },
+      "mainEntity": { "@id": "https://www.0xsiddhant.com/projects/bifrost/#software" },
+      "breadcrumb": { "@id": "https://www.0xsiddhant.com/projects/bifrost/#breadcrumb" },
+      "primaryImageOfPage": { "@type": "ImageObject", "url": "https://www.0xsiddhant.com/images/og/bifrost.png", "width": 1200, "height": 630 },
+      "author": { "@id": "https://www.0xsiddhant.com/#person" },
+      "datePublished": "2026-12-04",
+      "dateModified": "2026-12-04"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.0xsiddhant.com/projects/bifrost/#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.0xsiddhant.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Projects", "item": "https://www.0xsiddhant.com/#projects" },
+        { "@type": "ListItem", "position": 3, "name": "Bifrost", "item": "https://www.0xsiddhant.com/projects/bifrost/" }
+      ]
+    },
+    {
+      "@type": ["WebApplication", "SoftwareSourceCode"],
+      "@id": "https://www.0xsiddhant.com/projects/bifrost/#software",
+      "name": "Bifrost",
+      "description": "A private hub for every device on a home Wi-Fi network. One Mac or Linux machine runs the hub; every phone, tablet and laptop opens it in a browser to send and receive files, share a clipboard, and use a workbench of developer tools. No cloud, no public internet, no accounts. The browser tools are also available online as a static site.",
+      "url": "https://bifrost.0xsiddhant.com/",
+      "mainEntityOfPage": "https://www.0xsiddhant.com/projects/bifrost/",
+      "sameAs": "https://github.com/0xSiddhant/bifrost",
+      "codeRepository": "https://github.com/0xSiddhant/bifrost",
+      "programmingLanguage": ["TypeScript", "JavaScript"],
+      "applicationCategory": "UtilitiesApplication",
+      "applicationSubCategory": "Local network file sharing and developer tools",
+      "operatingSystem": "Hub: macOS, or Linux with Docker (including Raspberry Pi). Clients: any device with a modern web browser.",
+      "browserRequirements": "Requires a modern web browser",
+      "softwareVersion": "2.3.1",
+      "license": "https://opensource.org/licenses/MIT",
+      "isAccessibleForFree": true,
+      "image": "https://www.0xsiddhant.com/images/bifrost-home-1280.webp",
+      "screenshot": [
+        "https://www.0xsiddhant.com/images/bifrost-home-1280.webp",
+        "https://www.0xsiddhant.com/images/bifrost-send-phone.webp"
+      ],
+      "featureList": [
+        "Send files from any device to the hub, streamed, with a 2 GB default limit",
+        "Receive files on every device instantly over Server-Sent Events",
+        "Shared clipboard across devices",
+        "Read-later shelf with tags",
+        "Present Markdown or PDF slides fullscreen",
+        "JSON, JSONC and JSON Lines editor",
+        "Structural JSON diff with RFC 6902 JSON Patch export",
+        "Markdown editor with live preview and Mermaid diagrams",
+        "JavaScript workbench with regex tester and sandboxed runner",
+        "YAML workspace with YAML to JSON conversion",
+        "XML and Apple property list editor",
+        "Brotli compression and decompression",
+        "QR code generator, LAN speed test and LAN go-links",
+        "Base64, UUID, Unix time, URL encoding, JWT decoding, CIDR, cron, password and SHA-256 utilities",
+        "Command-line client and REST API with OpenAPI docs",
+        "Advertised over mDNS: devices open http://bifrost.local:4646"
+      ],
+      "keywords": "local network file sharing, LAN file transfer, send files iPhone to Android, self-hosted file sharing, AirDrop alternative, LocalSend alternative, shared clipboard, JSON editor, JSON diff, YAML to JSON, Markdown editor, JWT decoder, Raspberry Pi, mDNS",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "author": { "@id": "https://www.0xsiddhant.com/#person" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.0xsiddhant.com/#person",
+      "name": "Siddhant Kumar",
+      "alternateName": "0xSiddhant",
+      "jobTitle": "Senior Mobile Engineer",
+      "url": "https://www.0xsiddhant.com/",
+      "sameAs": ["https://github.com/0xSiddhant", "https://x.com/0x_Siddhant", "https://linkedin.com/in/siddhantkr"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.0xsiddhant.com/#website",
+      "url": "https://www.0xsiddhant.com/",
+      "name": "0xSiddhant"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.0xsiddhant.com/projects/bifrost/#faq",
+      "url": "https://www.0xsiddhant.com/projects/bifrost/#faq",
+      "isPartOf": {
+        "@id": "https://www.0xsiddhant.com/projects/bifrost/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I send files between an iPhone and an Android phone or a Windows PC without the cloud?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Run Bifrost on one machine at home. Every other device opens http://bifrost.local:4646 in its browser: Send uploads files to the hub, and Receive lists what's waiting, updated live. Nothing goes through the internet, and nobody needs an account."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need to install an app on every device?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Phones, tablets and laptops only need a modern web browser: scan the QR code to join. Only the machine that runs the hub needs Bifrost installed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What can I run the hub on?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A Mac, natively, kept running with PM2 or launchd, or any Linux machine with Docker, including a Raspberry Pi."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does anything leave my network?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The hub serves only your local network, is found over mDNS at http://bifrost.local:4646, and has no cloud service or accounts behind it. Admin settings sit behind a PIN."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use the developer tools without running a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, at bifrost.0xsiddhant.com. That site is a static build with no server behind it: every request path is compiled out, so what you paste stays in your browser. Features that need the hub, such as file transfer, the shared clipboard and saving documents, say so instead of failing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which developer tools does Bifrost include?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A JSON, JSONC and JSON Lines editor, a structural JSON diff with JSON Patch export, a Markdown editor with Mermaid diagrams, a JavaScript workbench with a regex tester, a YAML workspace with YAML to JSON conversion, an XML and Apple property list editor, and Brotli compression. The utilities cover Base64, JWT decoding, UUIDs, Unix time, URL encoding, CIDR ranges, cron expressions, passwords, SHA-256 hashes and QR codes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a command line or an API?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The bifrost CLI pushes and pulls files, reads and writes the shared clipboard, fetches saved documents and runs a speed test. Every feature also has a REST API under /api/v1, documented with OpenAPI in Swagger UI."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Bifrost free and open source?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Bifrost is free and open source under the MIT License, and the code is on GitHub."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="preload" href="/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/fonts/geist-mono-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/css/site.css" />
+<script src="/js/faq.js" defer></script>
+</head>
+<body id="top">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-out" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9" /></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6" /></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></symbol>
+  <symbol id="i-swap" viewBox="0 0 24 24"><path d="M7 4L3 8l4 4M3 8h14M17 12l4 4-4 4M21 16H7" /></symbol>
+  <symbol id="i-wand" viewBox="0 0 24 24"><path d="M4 20L15 9M17 3v4M15 5h4M20 9v2M19 10h2M10 3v2M9 4h2" /></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="1.5" /><rect x="13" y="3" width="8" height="8" rx="1.5" /><rect x="3" y="13" width="8" height="8" rx="1.5" /><rect x="13" y="13" width="8" height="8" rx="1.5" /></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" /></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7" /><path d="M5 10v10h14V10" /><path d="M10 20v-5h4v5" /></symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="nav" aria-label="Primary">
+  <div class="wrap nav-in">
+    <a class="brand" href="/"><span class="avatar" aria-hidden="true">SK</span>Siddhant Kumar</a>
+    <div class="nav-links">
+      <a class="navlink" href="/#experience">Experience</a>
+      <a class="navlink" href="/#projects">Projects</a>
+      <a class="navlink" href="/#toolbox">Toolbox</a>
+      <a class="btn" href="/#contact">Get in touch</a>
+    </div>
+  </div>
+</nav>
+
+<main id="main">
+
+<header class="wrap p-hero">
+  <nav aria-label="Breadcrumb">
+    <ol class="crumbs">
+      <li><a href="/">Home</a></li>
+      <li><a href="/#projects">Projects</a></li>
+      <li><span aria-current="page">Bifrost</span></li>
+    </ol>
+  </nav>
+  <div class="p-head">
+    <div class="meta"><span class="kind">Web app + LAN hub · v2.3.1</span><span class="status">Live</span></div>
+  </div>
+  <h1><span class="p-name">Bifrost</span> <span class="p-what">A private hub for every device on your Wi-Fi</span></h1>
+  <p class="p-lede">Bifrost turns one machine on your home network — a Mac, or a Linux box such as a Raspberry Pi — into a hub for every phone, tablet and laptop in the house. Send files between iPhone, Android and Windows, share a clipboard, and open a workbench of developer tools, all from a browser. No cloud, no public internet, no accounts.</p>
+  <ul class="platforms" aria-label="At a glance">
+    <li class="primary"><span class="dot" aria-hidden="true"></span>Self-hosted</li>
+    <li>Hub on macOS or Linux</li>
+    <li>Any browser as a client</li>
+    <li>Open source · MIT</li>
+  </ul>
+  <div class="hero-ctas">
+    <a class="btn btn-lg" href="https://bifrost.0xsiddhant.com/" target="_blank" rel="noopener">Open the browser tools<svg class="ic" width="16" height="16" aria-hidden="true"><use href="#i-out" /></svg></a>
+    <a class="ghost btn-lg" href="https://github.com/0xSiddhant/bifrost" target="_blank" rel="noopener">View on GitHub<svg class="ic" width="14" height="14" aria-hidden="true"><use href="#i-out" /></svg></a>
+  </div>
+
+  <div class="showcase">
+    <div class="shots">
+      <img src="/images/bifrost-home-1280.webp" srcset="/images/bifrost-home-640.webp 640w, /images/bifrost-home-1280.webp 1280w" sizes="(min-width: 1080px) 850px, 82vw" alt="Bifrost's home screen with Send files, Receive files and the Hermes shared clipboard" width="1280" height="1010" decoding="async" />
+      <img class="phone" src="/images/bifrost-send-phone.webp" srcset="/images/bifrost-send-phone-195.webp 195w, /images/bifrost-send-phone.webp 390w" sizes="(min-width: 1080px) 240px, 22vw" alt="Sending files to Bifrost from a phone" width="390" height="844" decoding="async" />
+    </div>
+  </div>
+</header>
+
+<section id="features" class="wrap p-sec" aria-labelledby="features-h">
+  <h2 id="features-h" class="h2">Three rooms, one hub</h2>
+  <p class="lede">Bifrost is organised into three tabs, each named after a world you might know. Every page keeps its own URL, so anything can be bookmarked.</p>
+  <div class="grid feats" style="--min: 320px">
+    <article class="feat">
+      <span class="tile" aria-hidden="true"><svg class="ic ic-thin" width="20" height="20"><use href="#i-swap" /></svg></span>
+      <span class="label">Midgard</span>
+      <h3>Transfer and sharing</h3>
+      <ul class="bullets">
+        <li>Send files from any device: streamed uploads up to 2 GB by default, staged so you can preview, rename or delete before publishing</li>
+        <li>Receive: drop a file into a folder in Finder and it appears on every device instantly; folders download as a .zip</li>
+        <li>Hermes, a clipboard shared across devices, and Accio, a read-later shelf with tags</li>
+        <li>Saga presents a Markdown or PDF deck fullscreen, with presenter notes</li>
+        <li>Previews for images, PDF, video and Markdown, and a QR code to join</li>
+      </ul>
+    </article>
+    <article class="feat">
+      <span class="tile" aria-hidden="true"><svg class="ic ic-thin" width="20" height="20"><use href="#i-wand" /></svg></span>
+      <span class="label">Ollivanders</span>
+      <h3>Developer tools</h3>
+      <ul class="bullets">
+        <li>Runestone: a JSON, JSONC and JSON Lines editor that keeps comments through format, minify and key sort</li>
+        <li>Variant: a structural JSON diff, exported as an RFC 6902 JSON Patch or a unified .patch</li>
+        <li>Edda: Markdown with live preview and Mermaid diagrams, shared as a page or exported to PDF</li>
+        <li>Loki: a JavaScript workbench with a regex tester and a sandboxed runner</li>
+        <li>Groot for YAML (with YAML ⇄ JSON), Atlas for XML and Apple property lists, and Brotli compression</li>
+        <li>Pensieve: one library of saved documents, each with its own data URL</li>
+      </ul>
+    </article>
+    <article class="feat">
+      <span class="tile" aria-hidden="true"><svg class="ic ic-thin" width="20" height="20"><use href="#i-grid" /></svg></span>
+      <span class="label">Diagon Alley</span>
+      <h3>Everyday utilities</h3>
+      <ul class="bullets">
+        <li>Sigil: a QR code generator</li>
+        <li>Nimbus: a LAN speed test with history for each device</li>
+        <li>Portkey: go-links on your network, like <code>bifrost.local:4646/go/wifi</code></li>
+        <li>Base64, UUID, Unix time, URL encoding, ASCII/hex/binary, JWT decoding, colour tools, a CIDR calculator, text case, a password generator, a cron explainer and SHA-256</li>
+      </ul>
+    </article>
+  </div>
+  <p class="note">Plus, everywhere: nine built-in themes, an idle screensaver, a hidden admin panel behind a PIN, a dashboard of the devices that have connected, and state that survives a restart.</p>
+</section>
+
+<section id="ways" class="wrap p-sec" aria-labelledby="ways-h">
+  <h2 id="ways-h" class="h2">Two ways to use it</h2>
+  <div class="grid feats" style="--min: 380px">
+    <article class="feat">
+      <span class="tile" aria-hidden="true"><svg class="ic ic-thin" width="20" height="20"><use href="#i-globe" /></svg></span>
+      <h3>The browser tools, online</h3>
+      <p class="desc">The editors, the diff, the JavaScript tools, the slide presenter and every utility are live at <a href="https://bifrost.0xsiddhant.com/" target="_blank" rel="noopener">bifrost.0xsiddhant.com</a>. It's a static site with no server behind it: every request path is compiled out of the build, so whatever you paste stays in your browser. Features that need the hub say so instead of failing.</p>
+    </article>
+    <article class="feat">
+      <span class="tile" aria-hidden="true"><svg class="ic ic-thin" width="20" height="20"><use href="#i-home" /></svg></span>
+      <h3>The hub, at home</h3>
+      <p class="desc">Run Bifrost on a Mac, natively, or on Linux — a Raspberry Pi included — with Docker. Every device on your Wi-Fi opens <code>http://bifrost.local:4646</code>, advertised over mDNS, or scans a QR code. The hub adds file transfer, the shared clipboard and saved documents, plus a CLI, a REST API with OpenAPI docs, backups and an optional Grafana stack.</p>
+    </article>
+  </div>
+</section>
+
+<section id="get-started" class="wrap p-sec" aria-labelledby="start-h">
+  <h2 id="start-h" class="h2">Run your own hub</h2>
+  <p class="lede">You need a current Node.js 22, 24 or 26 release and npm 10 or later. macOS is the main host; on Linux, the same commands run it in Docker.</p>
+  <ol class="grid steps code-steps">
+    <li>
+      <span class="num">01</span>
+      <h3>Install and set up</h3>
+      <p class="desc">Setup creates your <code>.env</code>, asks for an admin PIN, and makes the storage folders and the database.</p>
+      <div class="term">
+        <div class="term-bar"><i></i><i></i><i></i>zsh</div>
+<pre class="code"><code><span class="f">$</span> git clone \
+  https://github.com/0xSiddhant/bifrost
+<span class="f">$</span> cd bifrost &amp;&amp; npm install
+<span class="f">$</span> ./bifrost setup</code></pre>
+      </div>
+    </li>
+    <li>
+      <span class="num">02</span>
+      <h3>Start it, and keep it running</h3>
+      <p class="desc">Run it in the terminal, or install it as a service that restarts on crash and at login. On Linux, use <code>./bifrost docker up</code>.</p>
+      <div class="term">
+        <div class="term-bar"><i></i><i></i><i></i>zsh</div>
+<pre class="code"><code><span class="f">$</span> ./bifrost build
+<span class="f">$</span> ./bifrost start
+<span class="c"># or always on:</span>
+<span class="f">$</span> ./bifrost service pm2</code></pre>
+      </div>
+    </li>
+    <li>
+      <span class="num">03</span>
+      <h3>Open it on any device</h3>
+      <p class="desc">Open <code>http://bifrost.local:4646</code> on any device on the same Wi-Fi, or scan the QR code printed in the terminal. The optional CLI works from any computer.</p>
+      <div class="term">
+        <div class="term-bar"><i></i><i></i><i></i>bifrost CLI</div>
+<pre class="code"><code><span class="f">$</span> bifrost push ~/Desktop/notes.pdf
+<span class="f">$</span> bifrost pull
+<span class="f">$</span> bifrost clip | pbcopy</code></pre>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<section id="compare" class="wrap p-sec" aria-labelledby="compare-h">
+  <h2 id="compare-h" class="h2">How Bifrost compares</h2>
+  <p class="lede">There are good ways to move files between devices at home. Here's how the common ones work, and when each one is the better pick.</p>
+  <div class="card table-card">
+    <table class="cmp">
+      <thead>
+        <tr><th scope="col">Tool</th><th scope="col">How it works</th><th scope="col">Pick it when</th></tr>
+      </thead>
+      <tbody>
+        <tr class="self">
+          <th scope="row">Bifrost</th>
+          <td data-label="How it works">One machine at home runs the hub, and every other device opens it as a web page. Files wait on the hub, so devices don't need to be online at the same time.</td>
+          <td data-label="Pick it when">Your home mixes iPhone, Android, Windows and Mac, and you want files, a shared clipboard and developer tools in one private place, with nothing to install on each device.</td>
+        </tr>
+        <tr>
+          <th scope="row">AirDrop</th>
+          <td data-label="How it works">Built into Apple devices. It sends directly between two nearby devices.</td>
+          <td data-label="Pick it when">Every device involved is an iPhone, iPad or Mac.</td>
+        </tr>
+        <tr>
+          <th scope="row">LocalSend</th>
+          <td data-label="How it works">A free, open-source app you install on each device. It finds the others on your network and sends directly between them.</td>
+          <td data-label="Pick it when">You're happy to install an app everywhere and want device-to-device transfers with no server to run.</td>
+        </tr>
+        <tr>
+          <th scope="row">PairDrop</th>
+          <td data-label="How it works">A web page. Devices on the same network find each other, and files go from browser to browser over WebRTC.</td>
+          <td data-label="Pick it when">Both devices are open at the same moment, and you'd rather not host anything yourself.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="cmp-note">Bifrost is self-hosted, so one machine has to run the hub. Details about other tools come from their public documentation, as of December 2026.</p>
+</section>
+
+<section id="faq" class="wrap p-sec" aria-labelledby="faq-h">
+  <h2 id="faq-h" class="h2">Questions</h2>
+  <div class="faq">
+    <div class="faq-item">
+      <h3>How do I send files between an iPhone and an Android phone or a Windows PC without the cloud?</h3>
+      <div class="ans"><p>Run Bifrost on one machine at home. Every other device opens <code>http://bifrost.local:4646</code> in its browser: Send uploads files to the hub, and Receive lists what's waiting, updated live. Nothing goes through the internet, and nobody needs an account.</p></div>
+    </div>
+    <div class="faq-item">
+      <h3>Do I need to install an app on every device?</h3>
+      <div class="ans"><p>No. Phones, tablets and laptops only need a modern web browser: scan the QR code to join. Only the machine that runs the hub needs Bifrost installed.</p></div>
+    </div>
+    <div class="faq-item">
+      <h3>What can I run the hub on?</h3>
+      <div class="ans"><p>A Mac, natively, kept running with PM2 or launchd, or any Linux machine with Docker, including a Raspberry Pi.</p></div>
+    </div>
+    <div class="faq-item">
+      <h3>Does anything leave my network?</h3>
+      <div class="ans"><p>No. The hub serves only your local network, is found over mDNS at <code>http://bifrost.local:4646</code>, and has no cloud service or accounts behind it. Admin settings sit behind a PIN.</p></div>
+    </div>
+    <div class="faq-item">
+      <h3>Can I use the developer tools without running a server?</h3>
+      <div class="ans"><p>Yes, at bifrost.0xsiddhant.com. That site is a static build with no server behind it: every request path is compiled out, so what you paste stays in your browser. Features that need the hub, such as file transfer, the shared clipboard and saving documents, say so instead of failing.</p></div>
+    </div>
+    <div class="faq-item">
+      <h3>Which developer tools does Bifrost include?</h3>
+      <div class="ans"><p>A JSON, JSONC and JSON Lines editor, a structural JSON diff with JSON Patch export, a Markdown editor with Mermaid diagrams, a JavaScript workbench with a regex tester, a YAML workspace with YAML to JSON conversion, an XML and Apple property list editor, and Brotli compression. The utilities cover Base64, JWT decoding, UUIDs, Unix time, URL encoding, CIDR ranges, cron expressions, passwords, SHA-256 hashes and QR codes.</p></div>
+    </div>
+    <div class="faq-item">
+      <h3>Is there a command line or an API?</h3>
+      <div class="ans"><p>Yes. The <code>bifrost</code> CLI pushes and pulls files, reads and writes the shared clipboard, fetches saved documents and runs a speed test. Every feature also has a REST API under <code>/api/v1</code>, documented with OpenAPI in Swagger UI.</p></div>
+    </div>
+    <div class="faq-item">
+      <h3>Is Bifrost free and open source?</h3>
+      <div class="ans"><p>Yes. Bifrost is free and open source under the MIT License, and the code is on GitHub.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="more" class="wrap p-sec p-end" aria-labelledby="more-h">
+  <h2 id="more-h" class="h2">More projects</h2>
+  <div class="grid more">
+    <article class="mini lift">
+      <span class="stack">iOS library</span>
+      <h3>Cerebro</h3>
+      <p class="desc">A network inspector inside your iOS app: HTTP, WebSockets, Server-Sent Events, protobuf and your app's files.</p>
+      <a class="tlink stretched" href="/projects/cerebro/">More about Cerebro<svg class="ic" width="14" height="14" aria-hidden="true"><use href="#i-right" /></svg></a>
+    </article>
+    <article class="mini lift">
+      <span class="stack">Hosted mock API</span>
+      <h3>Mock API</h3>
+      <p class="desc">Upload any JSON, get a URL, then make it slow, flaky or wrong with one query parameter.</p>
+      <a class="tlink stretched" href="/projects/mock-api/">More about Mock API<svg class="ic" width="14" height="14" aria-hidden="true"><use href="#i-right" /></svg></a>
+    </article>
+    <article class="mini lift">
+      <span class="stack">Browser extension</span>
+      <h3>Sonorus</h3>
+      <p class="desc">Select any text on a web page and hear it instantly, with a floating, draggable player.</p>
+      <a class="tlink stretched" href="/projects/sonorus/">More about Sonorus<svg class="ic" width="14" height="14" aria-hidden="true"><use href="#i-right" /></svg></a>
+    </article>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-in">
+    <span>© 2026 Siddhant Kumar · 0xSiddhant</span>
+    <a href="/#projects">All projects</a>
+    <a href="#top">Back to top<svg class="ic" width="14" height="14" aria-hidden="true"><use href="#i-up" /></svg></a>
+  </div>
+</footer>
+
+</body>
+</html>

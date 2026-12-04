@@ -1,0 +1,25 @@
+# Siddhant Kumar (0xSiddhant)
+
+> Siddhant Kumar, known online as 0xSiddhant, is a senior mobile engineer at INDmoney in Gurugram, India: native iOS first (Swift, SwiftUI, UIKit), plus Android, Flutter and the Node.js backends behind them. He builds and runs open-source developer tools, listed below.
+
+Each project page explains what the tool does, how to start, how it compares with similar tools, and common questions.
+
+## Projects
+
+- [Cerebro](https://www.0xsiddhant.com/projects/cerebro/): A free, open-source network inspector that runs inside an iOS app. Add the Swift package and call `Cerebro.start()`; a floating button opens a dashboard of every HTTP request, WebSocket frame, Server-Sent Events stream and decoded protobuf body, plus a browser for the app's own files. No proxy, no certificates, no Mac. Works with certificate pinning, exports cURL and HAR, redacts chosen secrets, and is off by default in TestFlight and App Store builds. iOS and iPadOS 16+, Swift 5.9+, MIT.
+- [Bifrost](https://www.0xsiddhant.com/projects/bifrost/): A free, self-hosted hub for a home network. One Mac or Linux machine (including a Raspberry Pi) runs it; every phone, tablet and laptop opens it in a browser to send and receive files, share a clipboard, and use developer tools: JSON, YAML, XML and Markdown editors, a JSON diff, a JavaScript workbench, and utilities such as Base64, JWT and UUID. No cloud, no accounts. The browser tools are also online at https://bifrost.0xsiddhant.com/. MIT.
+- [Mock API](https://www.0xsiddhant.com/projects/mock-api/): A free hosted mock server for testing apps against slow, flaky and failing APIs. Upload any JSON to get a URL, then add `?delay=`, `?status=`, `?flaky=` or `?sequence=` to any request to slow it, force an HTTP error, fail a share of requests at random, or script a retry sequence. Also has /echo, /blackhole and paginated sample data. No account. Live at https://mock.0xsiddhant.com/.
+- [Sonorus](https://www.0xsiddhant.com/projects/sonorus/): A free text-to-speech browser extension. Select text on any web page, click the speaker icon, and a floating, draggable player reads it aloud in the voice and speed you choose. Reads text in iframes, web components and Chrome's PDF viewer. No account, no data collected. Chrome, Edge, Brave and Opera from the Chrome Web Store; Firefox and Safari from source. MIT.
+
+## About
+
+- [Homepage](https://www.0xsiddhant.com/): Experience, all projects (including apps shipped at INDmoney and TravClan), toolbox and contact.
+- [GitHub](https://github.com/0xSiddhant): Source code for the open-source projects.
+- [LinkedIn](https://linkedin.com/in/siddhantkr)
+- [X](https://x.com/0x_Siddhant)
+
+## Optional
+
+- [Cerebro guide](https://github.com/0xSiddhant/Cerebro/blob/main/docs/GUIDE.md): Configuration, redaction, protobuf rules, Server-Sent Events, Files tab and troubleshooting.
+- [Mock API reference](https://mock.0xsiddhant.com/docs.html): OpenAPI 3.1 reference for every endpoint and query parameter.
+- [Bifrost browser tools](https://bifrost.0xsiddhant.com/): The editors and utilities, running entirely in the browser.
